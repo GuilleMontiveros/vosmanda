@@ -1,1087 +1,380 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-AR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>vosmandá — La plataforma de pedidos propios para locales de San Juan</title>
-<meta name="description" content="Tu canal de pedidos propio, sin comisión, para locales de comida de San Juan. Cobrás al instante y tus clientes vuelven.">
+<title>vosmandá — Tu tienda de pedidos propia, sin comisión</title>
+<meta name="description" content="Tienda online de pedidos para locales de comida de San Juan. Sin comisión por pedido. Te la armamos nosotros y la probás 7 días gratis.">
 <meta property="og:title" content="vosmandá — pedidos propios sin comisión">
-<meta property="og:description" content="Tu canal de pedidos propio, sin comisión, para locales de comida de San Juan. Cobrás al instante y tus clientes vuelven.">
-<meta name="theme-color" content="#111111">
+<meta property="og:description" content="Tienda online de pedidos para locales de comida de San Juan. Sin comisión por pedido. 7 días gratis.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cdefs%3E%3Cmask id=%22m%22%3E%3Crect width=%22100%22 height=%22100%22 fill=%22%23fff%22/%3E%3Cpath d=%22M12 40 A9.5 9.5 0 0 0 31 40 A9.5 9.5 0 0 0 50 40 A9.5 9.5 0 0 0 69 40 A9.5 9.5 0 0 0 88 40%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%226.5%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M42 93 V77 A8 8 0 0 1 58 77 V93 Z%22 fill=%22%23000%22/%3E%3C/mask%3E%3C/defs%3E%3Crect x=%226%22 y=%228%22 width=%2288%22 height=%2284%22 rx=%2222%22 fill=%22%23EC2D74%22 mask=%22url%28%23m%29%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="marca/vosmanda-app-fucsia-180.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1)}
-body{margin:0;background:#FFFFFF}
-html{scrollbar-color:#C9C9CE #F5F5F5;accent-color:#D61F69;-webkit-tap-highlight-color:transparent}
-::selection{background:#FBCFE0;color:#111111}
-a{color:#111111;text-underline-offset:3px}a:hover{color:#111111}
-input{caret-color:#D61F69}
-:focus-visible{outline:2px solid #D61F69;outline-offset:3px;border-radius:8px}
-h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
-input[type=range]{accent-color:#111111;width:100%;height:28px}
-details summary{cursor:pointer;list-style:none;min-height:28px}
-details summary::-webkit-details-marker{display:none}
-.vm-skip{position:absolute;left:16px;top:-80px;z-index:50;background:#111111;color:#FFFFFF !important;padding:12px 18px;border-radius:12px;font-weight:600;text-decoration:none;transition:top 160ms var(--ease-out)}
-.vm-skip:focus{top:12px}
-.vm-field:focus-within{box-shadow:0 12px 40px rgba(17,17,17,.12),0 0 0 2px #D61F69 !important}
-.vm-field input:focus-visible{outline:none}
-@keyframes vm-enter{from{opacity:0;transform:translateY(16px);filter:blur(6px)}}
-@keyframes vm-fade{from{opacity:0}}
-.vm-e{animation:vm-enter 760ms var(--ease-out) both}
-.vm-e1{animation-delay:40ms}.vm-e2{animation-delay:110ms}.vm-e3{animation-delay:170ms}.vm-e4{animation-delay:250ms;animation-duration:900ms}
-@keyframes vm-rot{0%,20%{transform:translateY(0)}25%,45%{transform:translateY(-1.12em)}50%,70%{transform:translateY(-2.24em)}75%,95%{transform:translateY(-3.36em)}100%{transform:translateY(-4.48em)}}
-.vm-rot{animation:vm-rot 12s var(--ease-io) infinite}
-@keyframes vm-dash{to{stroke-dashoffset:-600}}
-.vm-flow{stroke-dasharray:3 22;animation:vm-dash 16s linear infinite}
-.vm-flow2{stroke-dasharray:60 340;animation:vm-dash 9s linear infinite}
-@keyframes vm-drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-3%,2%) scale(1.07)}}
-.vm-drift{animation:vm-drift 18s ease-in-out infinite;transform-origin:50% 50%}
-@keyframes vm-marq{to{transform:translateX(-50%)}}
-.vm-track{display:flex;width:max-content;animation:vm-marq 70s linear infinite}
-.vm-track.vm-rev{animation-direction:reverse}
-.vm-track.vm-slow{animation-duration:90s}
-.vm-marquee:hover .vm-track,.vm-marquee:focus-within .vm-track{animation-play-state:paused}
-@keyframes vm-phone{0%,14%{transform:translateY(0)}44%,62%{transform:translateY(-300px)}92%,100%{transform:translateY(0)}}
-.vm-phone{animation:vm-phone 15s var(--ease-io) infinite}
-@keyframes vm-toast{0%{opacity:0;transform:translateY(18px) scale(.96)}5%,21%{opacity:1;transform:none}26%,100%{opacity:0;transform:translateY(-14px) scale(.98)}}
-.vm-toast{opacity:0;animation:vm-toast 12s ease infinite}
-.vm-d1{animation-delay:3s}.vm-d2{animation-delay:6s}.vm-d3{animation-delay:9s}
-.vm-o1{animation-delay:1.5s}.vm-o2{animation-delay:4.5s}.vm-o3{animation-delay:7.5s}.vm-o4{animation-delay:10.5s}
-@keyframes vm-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.vm-fill{transform-origin:left center;animation:vm-fill 7s linear forwards}
-.vm-fill-done{animation:none;transform:scaleX(1)}
-@keyframes vm-in{from{opacity:0;transform:translateY(8px);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
-.vm-in{animation:vm-in 320ms var(--ease-out) both}
-@keyframes vm-float{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-6deg) translateY(-14px)}}
-.vm-float{animation:vm-float 6s ease-in-out infinite}
-@keyframes vm-bob{0%,100%{transform:rotate(5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-10px)}}
-.vm-bob{animation:vm-bob 5s ease-in-out infinite}
-@keyframes vm-pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
-.vm-pulse{animation:vm-pulse 1.6s var(--ease-out) infinite}
-@keyframes vm-pulse-f{0%{box-shadow:0 0 0 0 rgba(236,45,116,.55)}100%{box-shadow:0 0 0 10px rgba(236,45,116,0)}}
-.vm-pulse-f{animation:vm-pulse-f 1.6s var(--ease-out) infinite}
-@keyframes vm-blink{50%{opacity:.25}}
-.vm-blink{animation:vm-blink 1.2s steps(2,start) infinite}
-.vm-card{transition:transform 260ms var(--ease-out),box-shadow 260ms var(--ease-out)}
-.vm-btn{transition:transform 160ms var(--ease-out),filter 160ms var(--ease-out)}
-.vm-btn:active{transform:scale(.97)}
-.vm-tab{transition:color 160ms var(--ease-out),transform 160ms var(--ease-out)}
-.vm-tab:active{transform:scale(.98)}
-@media (hover:hover) and (pointer:fine){
-.vm-card:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(17,17,17,.18)}
-.vm-btn:hover{filter:brightness(1.08)}
-.vm-btn:hover:not(:active){transform:translateY(-1px)}
-.vm-tab:hover{color:#111111 !important}
-}
-.vm-still *,.vm-still *::before,.vm-still *::after,.vm-off,.vm-off *{animation-play-state:paused !important}
-@media (max-width: 960px){.vm-side{display:none !important}}
-@media (max-width: 700px){nav[aria-label="Principal"] a:not(.vm-btn){display:none !important}}
-@media (prefers-reduced-motion: reduce){
-.vm-rot,.vm-flow,.vm-flow2,.vm-drift,.vm-track,.vm-phone,.vm-float,.vm-bob,.vm-pulse,.vm-pulse-f,.vm-blink{animation:none !important}
-.vm-e,.vm-in{animation-name:vm-fade !important;animation-duration:240ms !important;animation-delay:0ms !important}
-.vm-marquee{overflow-x:auto !important}
-.vm-toast{animation:none !important;opacity:0}.vm-toast.vm-d0,.vm-toast.vm-o1{opacity:1}
-.vm-fill{animation:none !important;transform:scaleX(1)}
-.vm-card:hover{transform:none}
-}
+/* Paleta de marca: fucsia #EC2D74, botón #D61F69, texto fucsia #B3124F, negro #111111, rosa #FDE8F0.
+   Títulos en Outfit (la letra del logo), texto en Inter. Fotos de comida: Unsplash (licencia libre). */
+:root{--f:#EC2D74;--fb:#D61F69;--ft:#B3124F;--ink:#111111;--mut:#5B5660;--line:#ECE7EA;--soft:#FDE8F0;--bg2:#FBF7F9;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-tap-highlight-color:transparent;accent-color:var(--fb)}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;letter-spacing:-.02em;text-wrap:balance;margin:0}
+p{text-wrap:pretty;margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--fb);outline-offset:3px;border-radius:8px}
+img{display:block;max-width:100%}
+.skip{position:absolute;left:16px;top:-80px;z-index:60;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;transition:transform 160ms var(--ease),background 160ms}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--fb);color:#fff}
+.btn-d{background:var(--ink);color:#fff}
+.btn-o{border:1.5px solid #D9D2D6;color:var(--ink);background:#fff}
+@media (hover:hover){.btn-p:hover{background:#C2185E}.btn-d:hover{background:#2A2A2A}.btn-o:hover{border-color:var(--ink)}}
+/* Encabezado */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.nav{display:flex;gap:6px;align-items:center}
+.nav a.l{padding:12px 10px;font-weight:500;font-size:15px;text-decoration:none;color:#37333A}
+@media (hover:hover){.nav a.l:hover{color:var(--ft)}}
+@media (max-width:900px){.nav a.l{display:none}}
+@media (max-width:420px){.top .btn{padding:0 14px;font-size:15px}}
+/* Portada */
+.hero{padding:56px 0 24px;background:linear-gradient(180deg,#fff 0%,#FFF5F9 100%)}
+.hero-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
+@media (max-width:900px){.hero-g{grid-template-columns:1fr;gap:36px}.hero{padding-top:36px}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--ft);font-weight:600;font-size:14px}
+.hero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.04;margin-top:18px}
+.hero h1 em{font-style:normal;color:var(--f)}
+.hero .lead{margin-top:18px;font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:520px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;color:#3F3A42;font-size:15px}
+.checks li{display:flex;align-items:center;gap:6px}
+.checks svg{flex:none}
+/* Escena: panel atrás, celular adelante */
+.scene{position:relative;height:560px}
+.panel{position:absolute;left:0;top:40px;width:min(540px,88%);border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 30px 60px -20px rgba(90,20,50,.25);overflow:hidden}
+.panel .bar{justify-content:flex-start;display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--mut)}
+.panel .bar i{width:9px;height:9px;border-radius:50%;background:#E6E0E3}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px;background:#FAF8F9}
+.col h4{margin:0 0 8px;font:600 12px/1 Inter,sans-serif;color:#57525A;display:flex;justify-content:space-between}
+.col h4 b{background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font-weight:600}
+.ord{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px;font-size:12px;line-height:1.35}
+.ord.new{border-color:var(--f);box-shadow:0 0 0 3px rgba(236,45,116,.12)}
+.ord .r{display:flex;justify-content:space-between;gap:6px;font-weight:600;font-size:13px}
+.ord .s{color:#6B6670;margin-top:3px}
+.tag{display:inline-block;margin-top:6px;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:600}
+.tag.ok{background:#111;color:#fff}.tag.mp{background:var(--soft);color:var(--ft)}
+.phone{position:absolute;right:0;top:0;width:280px;height:560px;border-radius:44px;background:#141214;padding:10px;box-shadow:0 40px 80px -24px rgba(40,10,25,.45)}
+.screen{width:100%;height:100%;border-radius:35px;overflow:hidden;background:#fff;position:relative}
+.notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:84px;height:22px;border-radius:20px;background:#141214;z-index:3}
+.cover{height:132px;background:#3A1A10 center/cover no-repeat;position:relative}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.55))}
+.shop{position:absolute;left:14px;right:14px;bottom:10px;z-index:2;color:#fff;display:flex;align-items:end;gap:10px}
+.shop .av{width:44px;height:44px;border-radius:12px;background:var(--f);display:flex;align-items:center;justify-content:center;font:700 20px Outfit,sans-serif;border:2px solid #fff;flex:none}
+.shop b{display:block;font:600 17px/1.1 Outfit,sans-serif}.shop small{font-size:11px;opacity:.9}
+.chips{display:flex;gap:6px;padding:10px 12px 4px;overflow:hidden}
+.chips span{flex:none;padding:5px 10px;border-radius:999px;border:1px solid var(--line);font-size:11px;font-weight:600}
+.chips span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.promo{margin:8px 12px;padding:8px 10px;border-radius:10px;background:var(--soft);color:var(--ft);font-size:11px;font-weight:600}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:4px 12px}
+.cat{height:86px;border-radius:12px;background:#5A2A18 center/cover no-repeat;position:relative;overflow:hidden;display:flex;align-items:end;padding:8px}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.65))}
+.cat span{position:relative;z-index:1;color:#fff;font:600 13px Outfit,sans-serif}
+.cart{position:absolute;left:12px;right:12px;bottom:14px;z-index:2;background:var(--fb);color:#fff;border-radius:14px;padding:11px 14px;display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:600;white-space:nowrap}
+.toast{position:absolute;left:4%;bottom:70px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:0 16px 40px -12px rgba(40,10,25,.3);display:flex;gap:10px;align-items:center;font-size:13px;z-index:4}
+.toast b{display:block}
+.toast i{width:30px;height:30px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;flex:none}
+.demo-note{position:absolute;right:0;bottom:-28px;font-size:12px;color:#8A848D}
+@media (max-width:900px){.scene{height:540px;max-width:560px;margin:0 auto;width:100%}}
+@media (max-width:600px){.scene{height:auto;padding-bottom:28px}.panel{display:none}.phone{position:relative;margin:0 auto}.toast{position:relative;left:auto;right:auto;top:auto;bottom:auto;margin:16px auto 0;width:fit-content}.demo-note{left:0;right:0;text-align:center;bottom:0}}
+/* Secciones */
+.sec{padding:clamp(64px,8vw,104px) 0}
+.sec.alt{background:var(--bg2)}
+.h2{font-size:clamp(30px,4vw,46px);line-height:1.08}
+.sub{margin-top:12px;font-size:18px;color:var(--mut);max-width:620px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px;counter-reset:s}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.step .ph{height:150px;background:#5A2A18 center/cover no-repeat}
+.step .ph.ic{background:var(--soft);display:flex;align-items:center;justify-content:center}
+.step .tx{padding:18px}
+.step .n{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.step h3{font-size:20px;margin-top:12px}
+.step p{margin-top:6px;color:var(--mut);font-size:15px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+@media (max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.feats{grid-template-columns:1fr}}
+.feat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.feat .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center}
+.feat h3{font-size:19px;margin-top:14px}
+.feat p{margin-top:6px;color:var(--mut);font-size:15px}
+/* Te lo armamos */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media (max-width:900px){.why{grid-template-columns:1fr}}
+.why-img{border-radius:24px;aspect-ratio:4/3;background:#4A2416 center/cover no-repeat}
+.cmp{margin-top:28px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.cmp .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:8px;padding:12px 16px;border-top:1px solid var(--line);font-size:15px;align-items:center}
+.cmp .row:first-child{border-top:0;background:#FAF8F9;font-weight:600;font-size:13px;color:#57525A}
+.cmp .row span:not(:first-child){text-align:center}
+.cmp .yes{color:var(--ft);font-weight:700}.cmp .no{color:#8A848D}
+/* Precios */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px;max-width:900px}
+@media (max-width:760px){.plans{grid-template-columns:1fr}}
+.plan{border-radius:24px;padding:28px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+.plan.dk{background:var(--ink);color:#fff;border-color:var(--ink)}
+.plan h3{font-size:22px}
+.plan .d{margin-top:6px;color:var(--mut)}.plan.dk .d{color:#C9C3CB}
+.price{margin-top:22px;font:600 clamp(40px,10vw,52px)/1 Outfit,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.price small{font:500 17px Inter,sans-serif;color:var(--mut);letter-spacing:0}.plan.dk .price small{color:#C9C3CB}
+.free{margin-top:8px;font-weight:600;color:var(--ft)}.plan.dk .free{color:#F58AB3}
+.plan ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px;font-size:15px}
+.plan li{display:flex;gap:10px}.plan li svg{flex:none;margin-top:2px}
+.plan .btn{margin-top:auto}
+.fine{margin-top:16px;font-size:14px;color:var(--mut)}
+/* Preguntas */
+.faq{margin-top:32px;max-width:820px;display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 20px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;font-weight:600;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 24px Inter,sans-serif;color:var(--ft);flex:none;transition:transform 200ms var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 18px;color:var(--mut)}
+/* Cierre */
+.end{border-radius:28px;background:var(--ink);color:#fff;padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;overflow:hidden}
+@media (max-width:800px){.end{grid-template-columns:1fr}}
+.end h2{font-size:clamp(30px,4vw,46px);line-height:1.08}
+.end p{margin-top:12px;color:#C9C3CB;font-size:18px}
+.end .imgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.end .imgs div{aspect-ratio:1;border-radius:16px;background:#3A1A10 center/cover no-repeat}
+footer{padding:40px 0 110px;color:#6B6670;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.credit{width:100%;font-size:12px;color:#8A848D}
+/* Barra fija en el celular */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.06)}
+.mbar b{display:block;font-size:15px}.mbar small{color:var(--mut);font-size:13px}
+@media (max-width:760px){.mbar{display:flex}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.faq summary::after{transition:none}}
 </style>
-
-<style>html{scroll-behavior:smooth}[hidden]{display:none !important}</style>
 </head>
 <body>
+<a class="skip" href="#inicio">Saltar al contenido</a>
 
-
-<div class="vm-root" style="font-family: Inter, system-ui, sans-serif; color: #111111; background: #FFFFFF; min-height: 100vh; overflow-x: hidden; position: relative">
-<a class="vm-skip" href="#inicio">Saltar al contenido</a>
-
-<!-- NAV -->
-<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px)">
-<div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
-<a href="#inicio" aria-label="vosmandá, inicio" style="display: flex; align-items: center; gap: 9px; min-height: 44px; text-decoration: none; color: #111111">
-<svg viewBox="0 0 445.65 100" height="34" width="152" aria-hidden="true" style="flex: none; display: block"><defs><mask id="vmlogo0"><rect width="100" height="100" fill="#fff"/><path d="M12 40 A9.5 9.5 0 0 0 31 40 A9.5 9.5 0 0 0 50 40 A9.5 9.5 0 0 0 69 40 A9.5 9.5 0 0 0 88 40" fill="none" stroke="#000" stroke-width="6.5" stroke-linecap="round"/><path d="M42 93 V77 A8 8 0 0 1 58 77 V93 Z" fill="#000"/></mask></defs><rect x="6" y="8" width="88" height="84" rx="22" fill="#EC2D74" mask="url(#vmlogo0)"/><path d="M137.03 67.5 122.16 33.69H132.2L142.95 61.55H137.93L148.71 33.69H158.47L143.59 67.5Z M176.5 68.23Q171.4 68.23 167.3 65.89Q163.2 63.55 160.8 59.52Q158.4 55.49 158.4 50.52Q158.4 45.55 160.79 41.6Q163.18 37.64 167.28 35.3Q171.39 32.95 176.48 32.95Q181.62 32.95 185.72 35.27Q189.81 37.59 192.21 41.57Q194.61 45.55 194.61 50.52Q194.61 55.49 192.22 59.52Q189.83 63.55 185.74 65.89Q181.64 68.23 176.5 68.23ZM176.48 59.66Q179.07 59.66 181.05 58.5Q183.02 57.35 184.12 55.28Q185.21 53.2 185.21 50.54Q185.21 47.88 184.08 45.86Q182.95 43.84 181.01 42.69Q179.07 41.53 176.48 41.53Q173.96 41.53 171.98 42.69Q170 43.86 168.9 45.88Q167.8 47.9 167.8 50.56Q167.8 53.2 168.9 55.28Q170 57.35 171.98 58.5Q173.96 59.66 176.48 59.66Z M211.06 68.29Q208.15 68.29 205.41 67.53Q202.66 66.77 200.34 65.37Q198.02 63.98 196.34 62.04L201.82 56.51Q203.55 58.45 205.84 59.46Q208.14 60.46 210.94 60.46Q213.18 60.46 214.34 59.81Q215.5 59.15 215.5 57.91Q215.5 56.51 214.27 55.76Q213.04 55 211.09 54.45Q209.15 53.9 207 53.26Q204.85 52.62 202.89 51.52Q200.94 50.42 199.72 48.49Q198.49 46.55 198.49 43.49Q198.49 40.25 200.09 37.88Q201.68 35.51 204.6 34.19Q207.52 32.87 211.53 32.87Q215.71 32.87 219.12 34.33Q222.52 35.79 224.73 38.71L219.23 44.24Q217.69 42.39 215.75 41.54Q213.81 40.69 211.62 40.69Q209.55 40.69 208.48 41.31Q207.4 41.93 207.4 43.07Q207.4 44.31 208.62 45.01Q209.85 45.71 211.79 46.24Q213.74 46.76 215.88 47.44Q218.02 48.11 219.97 49.29Q221.91 50.47 223.13 52.43Q224.36 54.39 224.36 57.52Q224.36 62.48 220.77 65.38Q217.18 68.29 211.06 68.29Z M229.42 67.5V33.69H238.62V67.5ZM251.47 67.5V47.55Q251.47 44.59 249.63 42.95Q247.79 41.3 245.08 41.3Q243.22 41.3 241.77 42.05Q240.32 42.79 239.47 44.18Q238.62 45.57 238.62 47.55L235.03 45.8Q235.03 41.86 236.76 39.01Q238.48 36.16 241.42 34.57Q244.36 32.99 248.04 32.99Q251.59 32.99 254.45 34.56Q257.31 36.14 258.99 38.98Q260.67 41.83 260.67 45.78V67.5ZM273.52 67.5V47.55Q273.52 44.59 271.68 42.95Q269.84 41.3 267.13 41.3Q265.33 41.3 263.85 42.05Q262.37 42.79 261.52 44.18Q260.67 45.57 260.67 47.55L255.4 46.31Q255.67 42.21 257.56 39.25Q259.46 36.28 262.55 34.63Q265.64 32.99 269.42 32.99Q273.18 32.99 276.18 34.58Q279.19 36.17 280.95 39.1Q282.72 42.02 282.72 46.11V67.5Z M303.2 68.2Q298.58 68.2 294.89 65.89Q291.21 63.58 289.08 59.61Q286.96 55.63 286.96 50.65Q286.96 45.61 289.08 41.63Q291.21 37.64 294.89 35.32Q298.58 32.99 303.2 32.99Q306.84 32.99 309.71 34.48Q312.58 35.96 314.32 38.57Q316.06 41.18 316.18 44.5V56.69Q316.06 60.01 314.34 62.62Q312.63 65.22 309.73 66.71Q306.84 68.2 303.2 68.2ZM304.91 59.73Q308.76 59.73 311.12 57.17Q313.49 54.6 313.49 50.59Q313.49 47.9 312.42 45.84Q311.35 43.79 309.43 42.62Q307.5 41.46 304.93 41.46Q302.41 41.46 300.48 42.62Q298.56 43.79 297.45 45.85Q296.34 47.92 296.34 50.59Q296.34 53.27 297.44 55.34Q298.54 57.4 300.47 58.57Q302.41 59.73 304.91 59.73ZM313.01 67.5V58.42L314.48 50.17L313.01 42V33.69H322.13V67.5Z M351.91 67.5V48.13Q351.91 45.1 350.02 43.2Q348.13 41.3 345.19 41.3Q343.19 41.3 341.64 42.16Q340.1 43.02 339.24 44.57Q338.37 46.11 338.37 48.13L334.78 46.27Q334.78 42.33 336.51 39.35Q338.23 36.37 341.27 34.68Q344.31 32.99 348.16 32.99Q351.9 32.99 354.83 34.84Q357.76 36.7 359.44 39.69Q361.12 42.69 361.12 46.08V67.5ZM329.16 67.5V33.69H338.37V67.5Z M381.74 68.2Q377.05 68.2 373.34 65.89Q369.63 63.58 367.49 59.61Q365.36 55.63 365.36 50.64Q365.36 45.58 367.49 41.61Q369.63 37.64 373.32 35.32Q377.02 32.99 381.74 32.99Q385.39 32.99 388.31 34.48Q391.22 35.96 393.01 38.57Q394.81 41.18 394.93 44.5V56.51Q394.81 59.84 393.04 62.49Q391.27 65.14 388.33 66.67Q385.39 68.2 381.74 68.2ZM383.31 59.73Q385.9 59.73 387.81 58.57Q389.72 57.4 390.8 55.35Q391.89 53.29 391.89 50.59Q391.89 47.88 390.81 45.84Q389.73 43.8 387.81 42.63Q385.9 41.46 383.35 41.46Q380.81 41.46 378.89 42.63Q376.97 43.81 375.85 45.86Q374.74 47.92 374.74 50.59Q374.74 53.27 375.83 55.34Q376.93 57.4 378.88 58.56Q380.83 59.73 383.31 59.73ZM400.53 67.5H391.41V58.42L392.88 50.17L391.33 42V16.89H400.53Z M421.71 68.2Q417.09 68.2 413.4 65.89Q409.72 63.58 407.59 59.61Q405.47 55.63 405.47 50.65Q405.47 45.61 407.59 41.63Q409.72 37.64 413.4 35.32Q417.09 32.99 421.71 32.99Q425.35 32.99 428.22 34.48Q431.09 35.96 432.83 38.57Q434.57 41.18 434.69 44.5V56.69Q434.57 60.01 432.85 62.62Q431.14 65.22 428.24 66.71Q425.35 68.2 421.71 68.2ZM423.42 59.73Q427.27 59.73 429.63 57.17Q432 54.6 432 50.59Q432 47.9 430.93 45.84Q429.86 43.79 427.94 42.62Q426.01 41.46 423.44 41.46Q420.92 41.46 418.99 42.62Q417.07 43.79 415.96 45.85Q414.85 47.92 414.85 50.59Q414.85 53.27 415.95 55.34Q417.05 57.4 418.98 58.57Q420.92 59.73 423.42 59.73ZM431.52 67.5V58.42L432.99 50.17L431.52 42V33.69H440.64V67.5ZM419.76 29.37 416.26 25.04 426.31 14.12 432.22 21.25Z" fill="#111111"/></svg>
-</a>
-<nav aria-label="Principal" style="display: flex; align-items: center; gap: 26px; flex-wrap: wrap; font-size: 15px; font-weight: 500">
-<a href="#producto" style="text-decoration: none; color: #111111; display: inline-block; padding: 13px 2px">Producto</a>
-<a href="#calculadora" style="text-decoration: none; color: #111111; display: inline-block; padding: 13px 2px">Calculadora</a>
-<a href="#precios" style="text-decoration: none; color: #111111; display: inline-block; padding: 13px 2px">Precios</a>
-<a href="#preguntas" style="text-decoration: none; color: #111111; display: inline-block; padding: 13px 2px">Preguntas</a>
-<a class="vm-btn" href="#demo" style="text-decoration: none; background: #111111; color: #FFFFFF; padding: 13px 20px; border-radius: 12px; font-weight: 600">Quiero una demo</a>
+<header class="top">
+<div class="wrap">
+<a href="#inicio" aria-label="vosmandá, ir al inicio" style="display:flex;align-items:center;min-height:44px"><svg viewBox="0 0 445.65 100" width="134" height="30" role="img" aria-label="vosmandá"><defs><mask id="lg1"><rect width="100" height="100" fill="#fff"/><path d="M12 40 A9.5 9.5 0 0 0 31 40 A9.5 9.5 0 0 0 50 40 A9.5 9.5 0 0 0 69 40 A9.5 9.5 0 0 0 88 40" fill="none" stroke="#000" stroke-width="6.5" stroke-linecap="round"/><path d="M42 93 V77 A8 8 0 0 1 58 77 V93 Z" fill="#000"/></mask></defs><rect x="6" y="8" width="88" height="84" rx="22" fill="#EC2D74" mask="url(#lg1)"/><path d="M137.03 67.5 122.16 33.69H132.2L142.95 61.55H137.93L148.71 33.69H158.47L143.59 67.5Z M176.5 68.23Q171.4 68.23 167.3 65.89Q163.2 63.55 160.8 59.52Q158.4 55.49 158.4 50.52Q158.4 45.55 160.79 41.6Q163.18 37.64 167.28 35.3Q171.39 32.95 176.48 32.95Q181.62 32.95 185.72 35.27Q189.81 37.59 192.21 41.57Q194.61 45.55 194.61 50.52Q194.61 55.49 192.22 59.52Q189.83 63.55 185.74 65.89Q181.64 68.23 176.5 68.23ZM176.48 59.66Q179.07 59.66 181.05 58.5Q183.02 57.35 184.12 55.28Q185.21 53.2 185.21 50.54Q185.21 47.88 184.08 45.86Q182.95 43.84 181.01 42.69Q179.07 41.53 176.48 41.53Q173.96 41.53 171.98 42.69Q170 43.86 168.9 45.88Q167.8 47.9 167.8 50.56Q167.8 53.2 168.9 55.28Q170 57.35 171.98 58.5Q173.96 59.66 176.48 59.66Z M211.06 68.29Q208.15 68.29 205.41 67.53Q202.66 66.77 200.34 65.37Q198.02 63.98 196.34 62.04L201.82 56.51Q203.55 58.45 205.84 59.46Q208.14 60.46 210.94 60.46Q213.18 60.46 214.34 59.81Q215.5 59.15 215.5 57.91Q215.5 56.51 214.27 55.76Q213.04 55 211.09 54.45Q209.15 53.9 207 53.26Q204.85 52.62 202.89 51.52Q200.94 50.42 199.72 48.49Q198.49 46.55 198.49 43.49Q198.49 40.25 200.09 37.88Q201.68 35.51 204.6 34.19Q207.52 32.87 211.53 32.87Q215.71 32.87 219.12 34.33Q222.52 35.79 224.73 38.71L219.23 44.24Q217.69 42.39 215.75 41.54Q213.81 40.69 211.62 40.69Q209.55 40.69 208.48 41.31Q207.4 41.93 207.4 43.07Q207.4 44.31 208.62 45.01Q209.85 45.71 211.79 46.24Q213.74 46.76 215.88 47.44Q218.02 48.11 219.97 49.29Q221.91 50.47 223.13 52.43Q224.36 54.39 224.36 57.52Q224.36 62.48 220.77 65.38Q217.18 68.29 211.06 68.29Z M229.42 67.5V33.69H238.62V67.5ZM251.47 67.5V47.55Q251.47 44.59 249.63 42.95Q247.79 41.3 245.08 41.3Q243.22 41.3 241.77 42.05Q240.32 42.79 239.47 44.18Q238.62 45.57 238.62 47.55L235.03 45.8Q235.03 41.86 236.76 39.01Q238.48 36.16 241.42 34.57Q244.36 32.99 248.04 32.99Q251.59 32.99 254.45 34.56Q257.31 36.14 258.99 38.98Q260.67 41.83 260.67 45.78V67.5ZM273.52 67.5V47.55Q273.52 44.59 271.68 42.95Q269.84 41.3 267.13 41.3Q265.33 41.3 263.85 42.05Q262.37 42.79 261.52 44.18Q260.67 45.57 260.67 47.55L255.4 46.31Q255.67 42.21 257.56 39.25Q259.46 36.28 262.55 34.63Q265.64 32.99 269.42 32.99Q273.18 32.99 276.18 34.58Q279.19 36.17 280.95 39.1Q282.72 42.02 282.72 46.11V67.5Z M303.2 68.2Q298.58 68.2 294.89 65.89Q291.21 63.58 289.08 59.61Q286.96 55.63 286.96 50.65Q286.96 45.61 289.08 41.63Q291.21 37.64 294.89 35.32Q298.58 32.99 303.2 32.99Q306.84 32.99 309.71 34.48Q312.58 35.96 314.32 38.57Q316.06 41.18 316.18 44.5V56.69Q316.06 60.01 314.34 62.62Q312.63 65.22 309.73 66.71Q306.84 68.2 303.2 68.2ZM304.91 59.73Q308.76 59.73 311.12 57.17Q313.49 54.6 313.49 50.59Q313.49 47.9 312.42 45.84Q311.35 43.79 309.43 42.62Q307.5 41.46 304.93 41.46Q302.41 41.46 300.48 42.62Q298.56 43.79 297.45 45.85Q296.34 47.92 296.34 50.59Q296.34 53.27 297.44 55.34Q298.54 57.4 300.47 58.57Q302.41 59.73 304.91 59.73ZM313.01 67.5V58.42L314.48 50.17L313.01 42V33.69H322.13V67.5Z M351.91 67.5V48.13Q351.91 45.1 350.02 43.2Q348.13 41.3 345.19 41.3Q343.19 41.3 341.64 42.16Q340.1 43.02 339.24 44.57Q338.37 46.11 338.37 48.13L334.78 46.27Q334.78 42.33 336.51 39.35Q338.23 36.37 341.27 34.68Q344.31 32.99 348.16 32.99Q351.9 32.99 354.83 34.84Q357.76 36.7 359.44 39.69Q361.12 42.69 361.12 46.08V67.5ZM329.16 67.5V33.69H338.37V67.5Z M381.74 68.2Q377.05 68.2 373.34 65.89Q369.63 63.58 367.49 59.61Q365.36 55.63 365.36 50.64Q365.36 45.58 367.49 41.61Q369.63 37.64 373.32 35.32Q377.02 32.99 381.74 32.99Q385.39 32.99 388.31 34.48Q391.22 35.96 393.01 38.57Q394.81 41.18 394.93 44.5V56.51Q394.81 59.84 393.04 62.49Q391.27 65.14 388.33 66.67Q385.39 68.2 381.74 68.2ZM383.31 59.73Q385.9 59.73 387.81 58.57Q389.72 57.4 390.8 55.35Q391.89 53.29 391.89 50.59Q391.89 47.88 390.81 45.84Q389.73 43.8 387.81 42.63Q385.9 41.46 383.35 41.46Q380.81 41.46 378.89 42.63Q376.97 43.81 375.85 45.86Q374.74 47.92 374.74 50.59Q374.74 53.27 375.83 55.34Q376.93 57.4 378.88 58.56Q380.83 59.73 383.31 59.73ZM400.53 67.5H391.41V58.42L392.88 50.17L391.33 42V16.89H400.53Z M421.71 68.2Q417.09 68.2 413.4 65.89Q409.72 63.58 407.59 59.61Q405.47 55.63 405.47 50.65Q405.47 45.61 407.59 41.63Q409.72 37.64 413.4 35.32Q417.09 32.99 421.71 32.99Q425.35 32.99 428.22 34.48Q431.09 35.96 432.83 38.57Q434.57 41.18 434.69 44.5V56.69Q434.57 60.01 432.85 62.62Q431.14 65.22 428.24 66.71Q425.35 68.2 421.71 68.2ZM423.42 59.73Q427.27 59.73 429.63 57.17Q432 54.6 432 50.59Q432 47.9 430.93 45.84Q429.86 43.79 427.94 42.62Q426.01 41.46 423.44 41.46Q420.92 41.46 418.99 42.62Q417.07 43.79 415.96 45.85Q414.85 47.92 414.85 50.59Q414.85 53.27 415.95 55.34Q417.05 57.4 418.98 58.57Q420.92 59.73 423.42 59.73ZM431.52 67.5V58.42L432.99 50.17L431.52 42V33.69H440.64V67.5ZM419.76 29.37 416.26 25.04 426.31 14.12 432.22 21.25Z" fill="#111111"/></svg></a>
+<nav class="nav" aria-label="Principal">
+<a class="l" href="#como-funciona">Cómo funciona</a>
+<a class="l" href="#funciones">Funciones</a>
+<a class="l" href="#precios">Precios</a>
+<a class="l" href="#preguntas">Preguntas</a>
+<a class="btn btn-d" href="https://vosmanda.vercel.app/alta">Probá gratis</a>
 </nav>
 </div>
 </header>
 
-<!-- HERO -->
-
-
-<!-- CARRUSEL DE RUBROS -->
-<section id="inicio" style="padding: 56px 24px 0">
-<div style="max-width: 1240px; margin: 0 auto; text-align: center">
-<p class="vm-e" style="margin: 0; display: inline-flex; align-items: center; gap: 10px; padding: 9px 18px; border-radius: 999px; background: #FDE8F0; color: #B3124F; font-size: 15px; font-weight: 700; flex-wrap: wrap; justify-content: center">
-<span class="vm-pulse-f" style="width: 8px; height: 8px; border-radius: 999px; background: #EC2D74; display: inline-block"></span>
-Pedidos, ya. Comisión, nunca.<span style="font-weight: 500; color: #52525B">0% por pedido, siempre</span></p>
-<h1 class="vm-e vm-e1" style="margin: 20px auto 0; max-width: 1200px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(38px, 5.4vw, 78px); line-height: 1.12; letter-spacing: -0.04em; color: #3A3F3C">
-<span style="display: block">La plataforma para que tu local</span>
-<span style="display: block; height: 1.12em; overflow: hidden; color: #111111">
-<span class="vm-rot" style="display: block">
-<span style="display: block; height: 1.12em">venda más online.</span>
-<span style="display: block; height: 1.12em">cobre al instante.</span>
-<span style="display: block; height: 1.12em">no pague comisión.</span>
-<span style="display: block; height: 1.12em">tenga clientes fieles.</span>
-<span style="display: block; height: 1.12em" aria-hidden="true">venda más online.</span>
-</span>
-</span>
-</h1>
-<form class="vm-field vm-e vm-e2" style="margin: 36px auto 0; max-width: 520px; display: flex; gap: 8px; padding: 8px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 12px 40px rgba(17,17,17,0.12), 0 0 0 1px #E9E9EB; flex-wrap: wrap">
-<label for="local" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Nombre de tu local</label>
-<input id="local" placeholder="Escribí el nombre de tu local" style="flex: 1 1 220px; min-width: 0; height: 48px; border: 0; padding: 0 14px; font-size: 16px; font-family: Inter, sans-serif; color: #111111; background: transparent; outline: none">
-<a class="vm-btn" href="#demo" style="height: 48px; display: inline-flex; align-items: center; gap: 8px; padding: 0 20px; border-radius: 12px; background: #D61F69; color: #FFFFFF; font-weight: 600; font-size: 15px; text-decoration: none">Ver mi tienda gratis
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</form>
-<p class="vm-e vm-e3" style="margin: 14px 0 0; font-size: 14px; color: #5F5F68">Te la armamos en 48 horas. 7 días de prueba sin pagar.</p>
-</div>
-
-<!-- Escenario: panel verde + teléfono -->
-<div class="vm-e vm-e4" data-vm-anim style="position: relative; max-width: 1200px; height: 780px; margin: 56px auto 0">
-<button type="button" class="vm-btn" data-still-toggle aria-pressed="false" style="position: absolute; right: 16px; bottom: 16px; z-index: 4; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: rgba(17,17,17,0.72); color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; cursor: pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"></path></svg><span data-still-label>Pausar animaciones</span></button>
-<div style="position: absolute; left: 0; right: 0; top: 130px; bottom: 0; border-radius: 32px; overflow: hidden; background: linear-gradient(115deg, #9E0F45 0%, #D61F69 38%, #F0609A 72%, #FBCFE0 100%)">
-<svg class="vm-drift" viewBox="0 0 1200 650" preserveAspectRatio="none" style="position: absolute; inset: -8%; width: 116%; height: 116%" fill="none" aria-hidden="true">
-<path class="vm-flow" d="M-50 620 C 250 420, 420 300, 1250 120" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"></path>
-<path class="vm-flow" d="M-50 660 C 260 470, 460 360, 1250 190" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"></path>
-<path class="vm-flow" d="M-50 700 C 280 520, 500 420, 1250 260" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"></path>
-<path class="vm-flow" d="M-50 740 C 300 580, 540 480, 1250 330" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></path>
-<path class="vm-flow2" d="M-50 560 C 220 360, 380 240, 1250 50" stroke="rgba(255,255,255,0.55)" stroke-width="2"></path>
-<path class="vm-flow2" d="M-50 800 C 320 640, 580 540, 1250 400" stroke="rgba(255,255,255,0.4)" stroke-width="2" style="animation-delay: -4s"></path>
-<path d="M-50 600 C 240 400, 400 280, 1250 90" stroke="rgba(255,255,255,0.12)" stroke-width="1"></path>
-<path d="M-50 680 C 270 500, 480 390, 1250 225" stroke="rgba(255,255,255,0.12)" stroke-width="1"></path>
-<path d="M-50 760 C 310 610, 560 510, 1250 365" stroke="rgba(255,255,255,0.12)" stroke-width="1"></path>
-</svg>
-</div>
-
-<!-- Teléfono -->
-<div style="position: absolute; left: 50%; top: 0; bottom: 0; transform: translateX(-50%); width: 340px; max-width: 86vw; z-index: 2">
-<div style="height: 100%; border-radius: 54px 54px 0 0; background: #111111; padding: 12px 12px 0; box-sizing: border-box; box-shadow: 0 40px 90px rgba(17,17,17,0.45), inset 0 0 0 2px #2A2A2E">
-<div style="position: relative; height: 100%; border-radius: 44px 44px 0 0; overflow: hidden; background: #F5F5F5">
-<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 110px; height: 32px; border-radius: 999px; background: #111111; z-index: 3"></div>
-<div class="vm-phone" style="padding: 62px 14px 40px; display: flex; flex-direction: column; gap: 12px; font-size: 13px; text-align: left">
-<div style="background: #FFFFFF; border-radius: 20px; padding: 16px">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><p style="margin: 0; font-weight: 700; font-size: 16px">Tu informe de octubre</p><span style="font-size: 11px; font-weight: 600; color: #52525B; background: #F1F1F2; padding: 3px 8px; border-radius: 999px">Ejemplo</span></div>
-<p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68">La Esquina Pizzas</p>
-<div style="margin-top: 12px; display: flex; flex-direction: column">
-<div style="display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid #F1F1F2"><span style="color: #52525B">Pedidos por apps</span><span style="font-weight: 700">214</span></div>
-<div style="display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid #F1F1F2"><span style="color: #52525B">Vendiste por apps</span><span style="font-weight: 700">$6.000.000</span></div>
-<div style="display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid #F1F1F2"><span style="color: #52525B">Comisión que pagaste</span><span style="font-weight: 700; color: #B91C1C">−$1.680.000</span></div>
-<div style="display: flex; justify-content: space-between; padding: 9px 0"><span style="color: #52525B">Pedidos por tu canal</span><span style="font-weight: 700; color: #B45309">0</span></div>
-</div>
-</div>
-<div style="background: #FFFFFF; border-radius: 20px; padding: 16px">
-<p style="margin: 0; font-weight: 700; font-size: 16px; line-height: 1.3">Estás dejando $420.000 por mes. Arreglá esto:</p>
-<div style="margin-top: 12px; display: flex; flex-direction: column; gap: 8px">
-<div style="display: flex; gap: 10px; background: #F5F5F5; border-radius: 14px; padding: 11px">
-<span style="flex: none; width: 24px; height: 24px; border-radius: 8px; background: #FEE2E2; display: grid; place-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v5M12 17h.01"></path></svg></span>
-<div><p style="margin: 0; font-weight: 600">No tenés tienda propia</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68; line-height: 1.4">Te encuentran solo en las apps, al lado de tu competencia.</p></div>
-</div>
-<div style="display: flex; gap: 10px; background: #F5F5F5; border-radius: 14px; padding: 11px">
-<span style="flex: none; width: 24px; height: 24px; border-radius: 8px; background: #FEE2E2; display: grid; place-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v5M12 17h.01"></path></svg></span>
-<div><p style="margin: 0; font-weight: 600">Tus clientes no vuelven directo</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68; line-height: 1.4">No tenés sus datos para avisarles de una promo.</p></div>
-</div>
-<div style="display: flex; gap: 10px; background: #F5F5F5; border-radius: 14px; padding: 11px">
-<span style="flex: none; width: 24px; height: 24px; border-radius: 8px; background: #FEE2E2; display: grid; place-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v5M12 17h.01"></path></svg></span>
-<div><p style="margin: 0; font-weight: 600">Google Maps sin botón de pedir</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68; line-height: 1.4">Quien te busca termina pidiendo por una app.</p></div>
-</div>
-</div>
-<p style="margin: 12px 0 0; font-size: 12px; color: #5F5F68; text-align: center">Mejorá tu informe para vender más.</p>
-<span style="margin-top: 10px; display: block; text-align: center; background: #111111; color: #FFFFFF; border-radius: 12px; padding: 12px; font-weight: 600">Arreglalo con vosmandá</span>
-</div>
-<div style="background: #111111; color: #FFFFFF; border-radius: 20px; padding: 18px">
-<p style="margin: 0; font-size: 12px; color: #D4D4D8">Con tu canal propio, en noviembre</p>
-<p style="margin: 6px 0 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 30px; letter-spacing: -0.03em; color: #EC2D74">+$420.000</p>
-<p style="margin: 2px 0 0; font-size: 12px; color: #D4D4D8">quedaron en tu caja en vez de en la app</p>
-<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; align-items: end; height: 60px">
-<span style="height: 22%; background: rgba(255,255,255,0.25); border-radius: 6px"></span>
-<span style="height: 38%; background: rgba(255,255,255,0.3); border-radius: 6px"></span>
-<span style="height: 55%; background: rgba(255,255,255,0.4); border-radius: 6px"></span>
-<span style="height: 74%; background: rgba(255,255,255,0.55); border-radius: 6px"></span>
-<span style="height: 100%; background: #EC2D74; border-radius: 6px"></span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<!-- Notificaciones flotantes: izquierda -->
-<div class="vm-side" style="position: absolute; left: calc(50% - 520px); top: 300px; width: 260px; height: 120px; z-index: 3">
-<div class="vm-toast vm-d0" style="position: absolute; inset: 0 auto auto 0; width: 260px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; text-align: left">
-<p style="margin: 0; font-size: 12px; color: #5F5F68">Pedido nuevo · #129 · Sofía</p>
-<p style="margin: 4px 0 0; font-weight: 700; font-size: 18px">$22.400</p>
-<p style="margin: 8px 0 0; display: inline-flex; gap: 6px; align-items: center; font-size: 12px; font-weight: 600; color: #166534; background: #DCFCE7; padding: 4px 9px; border-radius: 999px"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Pagado con Mercado Pago</p>
-</div>
-<div class="vm-toast vm-d1" style="position: absolute; inset: 0 auto auto 0; width: 260px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; text-align: left">
-<p style="margin: 0; font-size: 12px; color: #5F5F68">Pedido nuevo · #130 · Martín</p>
-<p style="margin: 4px 0 0; font-weight: 700; font-size: 18px">$14.000</p>
-<p style="margin: 8px 0 0; display: inline-flex; gap: 6px; align-items: center; font-size: 12px; font-weight: 600; color: #92400E; background: #FEF3C7; padding: 4px 9px; border-radius: 999px">Retira a las 21:15</p>
-</div>
-<div class="vm-toast vm-d2" style="position: absolute; inset: 0 auto auto 0; width: 260px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; text-align: left">
-<p style="margin: 0; font-size: 12px; color: #5F5F68">Pedido nuevo · #131 · Lucía</p>
-<p style="margin: 4px 0 0; font-weight: 700; font-size: 18px">$31.500</p>
-<p style="margin: 8px 0 0; display: inline-flex; gap: 6px; align-items: center; font-size: 12px; font-weight: 600; color: #1E40AF; background: #DBEAFE; padding: 4px 9px; border-radius: 999px">Envío · Barrio Santa Lucía</p>
-</div>
-<div class="vm-toast vm-d3" style="position: absolute; inset: 0 auto auto 0; width: 260px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; text-align: left">
-<p style="margin: 0; font-size: 12px; color: #5F5F68">Pedido nuevo · #132 · Joaquín</p>
-<p style="margin: 4px 0 0; font-weight: 700; font-size: 18px">$9.500</p>
-<p style="margin: 8px 0 0; display: inline-flex; gap: 6px; align-items: center; font-size: 12px; font-weight: 600; color: #6B21A8; background: #F3E8FF; padding: 4px 9px; border-radius: 999px">Cupón PROMO10 aplicado</p>
-</div>
-</div>
-
-<!-- Notificaciones flotantes: derecha -->
-<div class="vm-side" style="position: absolute; right: calc(50% - 520px); top: 470px; width: 250px; height: 110px; z-index: 3">
-<div class="vm-toast vm-o1" style="position: absolute; inset: 0 auto auto 0; width: 250px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; display: flex; gap: 12px; align-items: center; text-align: left">
-<span style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #111111; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg></span>
-<div><p style="margin: 0; font-weight: 700; font-size: 14px">Martín ganó su 15% off</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68">5 pedidos por tu canal</p></div>
-</div>
-<div class="vm-toast vm-o2" style="position: absolute; inset: 0 auto auto 0; width: 250px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; display: flex; gap: 12px; align-items: center; text-align: left">
-<span style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #FCE7F3; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9D174D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16v-8H4zM12 13V8M12 8c-1.5 0-2-1.2-2-2s1-2.5 2-3.5c1 1 2 2.7 2 3.5s-.5 2-2 2zM4 17c2.7 0 2.7-2 5.3-2s2.7 2 5.4 2 2.6-2 5.3-2"></path></svg></span>
-<div><p style="margin: 0; font-weight: 700; font-size: 14px">Cumple de Lucía</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68">Mandale su saludo con un toque</p></div>
-</div>
-<div class="vm-toast vm-o3" style="position: absolute; inset: 0 auto auto 0; width: 250px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; display: flex; gap: 12px; align-items: center; text-align: left">
-<span style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #DCFCE7; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg></span>
-<div><p style="margin: 0; font-weight: 700; font-size: 14px">Ahorraste $86.000</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68">en comisiones esta semana</p></div>
-</div>
-<div class="vm-toast vm-o4" style="position: absolute; inset: 0 auto auto 0; width: 250px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 20px 50px rgba(17,17,17,0.28); box-sizing: border-box; display: flex; gap: 12px; align-items: center; text-align: left">
-<span style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #DBEAFE; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"></path><path d="M14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"></path></svg></span>
-<div><p style="margin: 0; font-weight: 700; font-size: 14px">Cliente nuevo</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F5F68">Pidió desde Google Maps</p></div>
-</div>
-</div>
-</div>
-</section><section style="padding: 112px 0 40px">
-<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
-<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.04em">Lo que puede recuperar tu local</h2>
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 400px"><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Estimado si pasás 1 de cada 4 pedidos de las apps a tu canal, con una comisión del 28%.</p><button type="button" class="vm-btn" data-still-toggle aria-pressed="false" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid #E4E4E7; border-radius: 999px; background: #FFFFFF; color: #111111; font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; cursor: pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"></path></svg><span data-still-label>Pausar animaciones</span></button></div>
-</div>
-<div data-vm-anim class="vm-marquee" style="margin-top: 44px; overflow: hidden; padding: 12px 0 28px">
-<div class="vm-track">
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #C2410C; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.18); padding: 7px 13px; border-radius: 999px">Pizzería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M12 2L22 20Q12 24 2 20Z M13.6 11a1.6 1.6 0 1 1-3.2 0a1.6 1.6 0 1 1 3.2 0 M10.6 16a1.6 1.6 0 1 1-3.2 0a1.6 1.6 0 1 1 3.2 0 M16.6 16a1.6 1.6 0 1 1-3.2 0a1.6 1.6 0 1 1 3.2 0"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$280.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una pizzería que vende $4.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #7C3A12; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.18); padding: 7px 13px; border-radius: 999px">Hamburguesería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M4 10a8 6 0 0 1 16 0Z M3 13h18 M4 16h16v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$245.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una hamburguesería que vende $3.500.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #111111; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.14); padding: 7px 13px; border-radius: 999px">Sushi</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M4 9a8 4 0 1 0 16 0a8 4 0 1 0-16 0 M4 9v6c0 2.2 3.6 4 8 4s8-1.8 8-4V9 M8.5 9a3.5 1.7 0 1 0 7 0a3.5 1.7 0 1 0-7 0"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$350.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una sushi que vende $5.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #F2C14E; color: #111111; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(17,17,17,0.08); padding: 7px 13px; border-radius: 999px">Empanadas</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M2 16a10 9 0 0 1 20 0Z M4.5 16l1.2 2.2 M8.3 16l.8 2.6 M12 16v2.8 M15.7 16l-.8 2.6 M19.5 16l-1.2 2.2"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$140.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una empanadas que vende $2.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #F7C6DA; color: #111111; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(17,17,17,0.08); padding: 7px 13px; border-radius: 999px">Heladería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M7 8a5 5 0 1 1 10 0a5 5 0 1 1-10 0 M7.5 10.5L12 22l4.5-11.5"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$175.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una heladería que vende $2.500.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #9A3412; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.18); padding: 7px 13px; border-radius: 999px">Rotisería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M15 3a5 5 0 0 1 3.5 8.5l-4.5 4.5-3.5-3.5 4.5-4.5A5 5 0 0 1 15 3Z M10.5 13.5l-5 5 M6.5 20a1.5 1.5 0 1 1-3 0a1.5 1.5 0 1 1 3 0"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$210.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una rotisería que vende $3.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #1E3A8A; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.16); padding: 7px 13px; border-radius: 999px">Lomitería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M3 10c0-3 4-5 9-5s9 2 9 5Z M3 13h18 M3 16h18v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$224.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una lomitería que vende $3.200.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #C2410C; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.18); padding: 7px 13px; border-radius: 999px">Pizzería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M12 2L22 20Q12 24 2 20Z M13.6 11a1.6 1.6 0 1 1-3.2 0a1.6 1.6 0 1 1 3.2 0 M10.6 16a1.6 1.6 0 1 1-3.2 0a1.6 1.6 0 1 1 3.2 0 M16.6 16a1.6 1.6 0 1 1-3.2 0a1.6 1.6 0 1 1 3.2 0"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$280.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una pizzería que vende $4.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #7C3A12; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.18); padding: 7px 13px; border-radius: 999px">Hamburguesería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M4 10a8 6 0 0 1 16 0Z M3 13h18 M4 16h16v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$245.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una hamburguesería que vende $3.500.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #111111; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.14); padding: 7px 13px; border-radius: 999px">Sushi</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M4 9a8 4 0 1 0 16 0a8 4 0 1 0-16 0 M4 9v6c0 2.2 3.6 4 8 4s8-1.8 8-4V9 M8.5 9a3.5 1.7 0 1 0 7 0a3.5 1.7 0 1 0-7 0"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$350.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una sushi que vende $5.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #F2C14E; color: #111111; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(17,17,17,0.08); padding: 7px 13px; border-radius: 999px">Empanadas</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M2 16a10 9 0 0 1 20 0Z M4.5 16l1.2 2.2 M8.3 16l.8 2.6 M12 16v2.8 M15.7 16l-.8 2.6 M19.5 16l-1.2 2.2"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$140.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una empanadas que vende $2.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #F7C6DA; color: #111111; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(17,17,17,0.08); padding: 7px 13px; border-radius: 999px">Heladería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M7 8a5 5 0 1 1 10 0a5 5 0 1 1-10 0 M7.5 10.5L12 22l4.5-11.5"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$175.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una heladería que vende $2.500.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #9A3412; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.18); padding: 7px 13px; border-radius: 999px">Rotisería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M15 3a5 5 0 0 1 3.5 8.5l-4.5 4.5-3.5-3.5 4.5-4.5A5 5 0 0 1 15 3Z M10.5 13.5l-5 5 M6.5 20a1.5 1.5 0 1 1-3 0a1.5 1.5 0 1 1 3 0"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$210.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una rotisería que vende $3.000.000 por mes en apps.</p>
-</div>
-</div>
-
-<div class="vm-card" style="flex: none; width: 300px; height: 440px; margin-right: 20px; border-radius: 28px; background: #1E3A8A; color: #FFFFFF; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; position: relative; overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1">
-<span style="font-weight: 700; font-size: 15px; background: rgba(255,255,255,0.16); padding: 7px 13px; border-radius: 999px">Lomitería</span>
-<span style="font-size: 12px; font-weight: 600">Estimado</span>
-</div>
-<svg viewBox="0 0 24 24" width="230" height="230" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -36px; top: 70px; opacity: 0.22"><path d="M3 10c0-3 4-5 9-5s9 2 9 5Z M3 13h18 M3 16h18v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"></path></svg>
-<div style="margin-top: auto; position: relative; z-index: 1">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.04em; line-height: 1">+$224.000</p>
-<p style="margin: 8px 0 0; font-weight: 600; font-size: 16px">por mes que quedan en tu caja</p>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.45; opacity: 0.9">Una lomitería que vende $3.200.000 por mes en apps.</p>
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- PESTAÑAS -->
-<section id="producto" style="padding: 80px 24px 112px">
-<div style="max-width: 1200px; margin: 0 auto">
-<h2 style="margin: 0; max-width: 900px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.04em"><span style="color: #7C7C85">Con vosmandá tenés más pedidos directos,</span> más clientes que vuelven y cero comisión.</h2>
-<div role="tablist" aria-label="Funciones" style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 24px">
-
-<button class="vm-tab" role="tab" aria-selected="true" data-tab="0"  style="appearance: none; background: none; border: 0; padding: 0 0 14px; text-align: left; cursor: pointer; font-family: Inter, sans-serif; font-size: 17px; font-weight: 600; color: #111111; position: relative; min-height: 44px">
-Más pedidos directos
-<span style="position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 3px; background: #E7E7E9; overflow: hidden; display: block">
-
-</span>
-</button>
-
-<button class="vm-tab" role="tab" aria-selected="false" data-tab="1"  style="appearance: none; background: none; border: 0; padding: 0 0 14px; text-align: left; cursor: pointer; font-family: Inter, sans-serif; font-size: 17px; font-weight: 600; color: #5F5F68; position: relative; min-height: 44px">
-Cobro al instante
-<span style="position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 3px; background: #E7E7E9; overflow: hidden; display: block">
-
-</span>
-</button>
-
-<button class="vm-tab" role="tab" aria-selected="false" data-tab="2"  style="appearance: none; background: none; border: 0; padding: 0 0 14px; text-align: left; cursor: pointer; font-family: Inter, sans-serif; font-size: 17px; font-weight: 600; color: #5F5F68; position: relative; min-height: 44px">
-Clientes que vuelven
-<span style="position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 3px; background: #E7E7E9; overflow: hidden; display: block">
-
-</span>
-</button>
-
-<button class="vm-tab" role="tab" aria-selected="false" data-tab="3"  style="appearance: none; background: none; border: 0; padding: 0 0 14px; text-align: left; cursor: pointer; font-family: Inter, sans-serif; font-size: 17px; font-weight: 600; color: #5F5F68; position: relative; min-height: 44px">
-Más visitas en Google
-<span style="position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 3px; background: #E7E7E9; overflow: hidden; display: block">
-
-</span>
-</button>
-
-</div>
-
-<div style="margin-top: 28px; border-radius: 32px; background: #F6F4F5; overflow: hidden; min-height: 560px">
-<div data-panel="0">
-<div class="vm-in" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: 56px; box-sizing: border-box; min-height: 560px">
-<div style="flex: 1 1 360px; min-width: 0">
-<h3 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.035em">Tu carta, tu marca y tu link. Sin la competencia al lado.</h3>
-<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.55; color: #55525A; max-width: 460px">Tus clientes piden desde Instagram, un QR o Google. Eligen, pagan y el pedido llega a tu panel.</p>
-<a href="#demo" style="margin-top: 18px; min-height: 44px; display: inline-flex; gap: 8px; align-items: center; font-weight: 600; color: #111111">Quiero mi tienda<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
-<div style="width: 290px; height: 520px; border-radius: 44px; background: #111111; padding: 10px; box-sizing: border-box; box-shadow: 0 30px 70px rgba(17,17,17,0.3)">
-<div style="height: 100%; border-radius: 35px; overflow: hidden; background: #F7F7F7; font-size: 12px">
-<div style="background: #C2410C; color: #FFFFFF; padding: 40px 16px 16px">
-<div style="display: flex; align-items: center; gap: 10px">
-<span style="width: 42px; height: 42px; border-radius: 12px; background: rgba(255,255,255,0.2); display: grid; place-items: center; font-weight: 800; font-size: 18px">L</span>
-<div><p style="margin: 0; font-weight: 700; font-size: 16px">La Esquina Pizzas</p><p style="margin: 2px 0 0; font-size: 11px; color: #FFE8DC">Pizzas a la piedra y empanadas</p></div>
-</div>
-<div style="display: flex; gap: 6px; margin-top: 12px; flex-wrap: wrap">
-<span style="background: rgba(255,255,255,0.2); border-radius: 999px; padding: 4px 9px; font-size: 10px">Abierto · 19:30 a 00:00</span>
-<span style="background: #FFFFFF; color: #C2410C; border-radius: 999px; padding: 4px 9px; font-size: 10px; font-weight: 700">Cada 5 pedidos, 15% off</span>
-</div>
-</div>
-<div style="padding: 14px 12px; display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0 0 2px; font-weight: 700; font-size: 13px">Pizzas</p>
-<div style="background: #FFFFFF; border-radius: 14px; padding: 12px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #EEEDED"><div><p style="margin: 0; font-weight: 600">Muzzarella</p><p style="margin: 3px 0 0; font-weight: 700">$9.500</p></div><span style="background: #C2410C; color: #FFFFFF; border-radius: 999px; padding: 6px 11px; font-weight: 600; font-size: 11px">Agregar</span></div>
-<div style="background: #FFFFFF; border-radius: 14px; padding: 12px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #EEEDED"><div><p style="margin: 0; font-weight: 600">Napolitana</p><p style="margin: 3px 0 0; font-weight: 700">$11.200</p></div><span style="background: #F3F2F2; border-radius: 999px; padding: 6px 11px; font-weight: 700; font-size: 11px">− 2 +</span></div>
-<div style="background: #FFFFFF; border-radius: 14px; padding: 12px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #EEEDED"><div><p style="margin: 0; font-weight: 600">Fugazzeta</p><p style="margin: 3px 0 0; font-weight: 700">$10.800</p></div><span style="background: #C2410C; color: #FFFFFF; border-radius: 999px; padding: 6px 11px; font-weight: 600; font-size: 11px">Agregar</span></div>
-<p style="margin: 6px 0 2px; font-weight: 700; font-size: 13px">Empanadas</p>
-<div style="background: #FFFFFF; border-radius: 14px; padding: 12px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #EEEDED"><div><p style="margin: 0; font-weight: 600">Docena de carne</p><p style="margin: 3px 0 0; font-weight: 700">$14.000</p></div><span style="background: #C2410C; color: #FFFFFF; border-radius: 999px; padding: 6px 11px; font-weight: 600; font-size: 11px">Agregar</span></div>
-<div style="margin-top: 6px; background: #C2410C; color: #FFFFFF; border-radius: 14px; padding: 13px 14px; display: flex; justify-content: space-between; font-weight: 700"><span>Ver pedido · 2</span><span>$22.400</span></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<div data-panel="1" hidden>
-<div class="vm-in" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: 56px; box-sizing: border-box; min-height: 560px">
-<div style="flex: 1 1 360px; min-width: 0">
-<h3 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.035em">La plata entra directo a tu cuenta. No esperás liquidaciones.</h3>
-<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.55; color: #55525A; max-width: 460px">Mercado Pago, transferencia o efectivo. Ves al toque qué está pagado y qué falta cobrar.</p>
-</div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px; max-width: 460px; margin: 0 auto">
-<div style="background: #FFFFFF; border-radius: 24px; padding: 28px; box-shadow: 0 24px 60px rgba(17,17,17,0.14); text-align: center">
-<span style="width: 64px; height: 64px; border-radius: 999px; background: #DCFCE7; display: inline-grid; place-items: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 20px">Pago aprobado</p>
-<p style="margin: 4px 0 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.03em">$22.400</p>
-<p style="margin: 6px 0 0; font-size: 14px; color: #5F5F68">Pedido #128 · Mercado Pago · acreditado en tu cuenta</p>
-</div>
-<div style="background: #FFFFFF; border-radius: 20px; padding: 6px 20px; font-size: 14px">
-<div style="display: flex; justify-content: space-between; align-items: center; padding: 13px 0; border-bottom: 1px solid #F1F1F2"><span style="font-weight: 600">#127 · Martín</span><span style="font-size: 12px; font-weight: 600; background: #DCFCE7; color: #166534; padding: 3px 9px; border-radius: 999px">Transferencia</span></div>
-<div style="display: flex; justify-content: space-between; align-items: center; padding: 13px 0; border-bottom: 1px solid #F1F1F2"><span style="font-weight: 600">#126 · Valentina</span><span style="font-size: 12px; font-weight: 600; background: #DCFCE7; color: #166534; padding: 3px 9px; border-radius: 999px">Mercado Pago</span></div>
-<div style="display: flex; justify-content: space-between; align-items: center; padding: 13px 0"><span style="font-weight: 600">#125 · Tomás</span><span style="font-size: 12px; font-weight: 600; background: #FEF3C7; color: #92400E; padding: 3px 9px; border-radius: 999px">Efectivo al entregar</span></div>
-</div>
-</div>
-</div>
-</div>
-
-<div data-panel="2" hidden>
-<div class="vm-in" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: 56px; box-sizing: border-box; min-height: 560px">
-<div style="flex: 1 1 360px; min-width: 0">
-<h3 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.035em">Premios y cupones automáticos. Cumpleaños con un toque.</h3>
-<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.55; color: #55525A; max-width: 460px">Con las apps, el cliente es de la app. Acá queda guardado en tu panel para volver a venderle.</p>
-</div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px; max-width: 460px; margin: 0 auto">
-<div style="background: #111111; color: #FFFFFF; border-radius: 24px; padding: 24px">
-<p style="margin: 0; font-weight: 700; font-size: 18px">Premio cliente fiel</p>
-<p style="margin: 4px 0 0; font-size: 14px; color: #D4D4D8">Te faltan 2 pedidos para tu 15% off</p>
-<div style="margin-top: 16px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
-<span style="height: 12px; border-radius: 999px; background: #EC2D74"></span><span style="height: 12px; border-radius: 999px; background: #EC2D74"></span><span style="height: 12px; border-radius: 999px; background: #EC2D74"></span><span style="height: 12px; border-radius: 999px; background: rgba(255,255,255,0.2)"></span><span style="height: 12px; border-radius: 999px; background: rgba(255,255,255,0.2)"></span>
-</div>
-</div>
-<div style="background: #FFFFFF; border-radius: 20px; padding: 6px 20px; font-size: 14px">
-<div style="display: flex; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid #F1F1F2"><span style="font-weight: 600">Sofía R.</span><span style="color: #52525B">9 pedidos · frecuente</span></div>
-<div style="display: flex; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid #F1F1F2"><span style="font-weight: 600">Martín G.</span><span style="color: #52525B">cumple el viernes</span></div>
-<div style="display: flex; justify-content: space-between; padding: 13px 0"><span style="font-weight: 600">Lucía P.</span><span style="color: #52525B">hace 34 días que no pide</span></div>
-</div>
-</div>
-</div>
-</div>
-
-<div data-panel="3" hidden>
-<div class="vm-in" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: 56px; box-sizing: border-box; min-height: 560px">
-<div style="flex: 1 1 360px; min-width: 0">
-<h3 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.035em">Quien te busca en Google te pide a vos, no a una app.</h3>
-<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.55; color: #55525A; max-width: 460px">Ponemos el botón de pedir en tu perfil de Google Maps y lo dejamos completo con fotos y horarios.</p>
-</div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px; max-width: 460px; margin: 0 auto">
-<div style="background: #FFFFFF; border-radius: 16px; padding: 14px 18px; display: flex; gap: 10px; align-items: center; box-shadow: 0 14px 40px rgba(17,17,17,0.12); font-size: 15px">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5F5F68" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5"></path></svg>
-<span>pizzería cerca de mí</span><span class="vm-blink" style="width: 2px; height: 18px; background: #111111"></span>
-</div>
-<div style="background: #FFFFFF; border-radius: 20px; padding: 20px; border: 2px solid #D61F69">
-<div style="display: flex; justify-content: space-between; gap: 10px"><p style="margin: 0; font-weight: 700; font-size: 17px">La Esquina Pizzas</p><span style="font-size: 12px; font-weight: 600; color: #166534; background: #DCFCE7; padding: 3px 9px; border-radius: 999px; height: fit-content">1.º</span></div>
-<p style="margin: 4px 0 0; font-size: 13px; color: #5F5F68">Pizzería · Rivadavia · Abierto hasta las 00:00</p>
-<div style="margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap">
-<span style="background: #D61F69; color: #FFFFFF; padding: 9px 16px; border-radius: 999px; font-weight: 600; font-size: 13px">Pedir online</span>
-<span style="border: 1px solid #D7D7DA; padding: 9px 16px; border-radius: 999px; font-weight: 600; font-size: 13px">Cómo llegar</span>
-<span style="border: 1px solid #D7D7DA; padding: 9px 16px; border-radius: 999px; font-weight: 600; font-size: 13px">Llamar</span>
-</div>
-</div>
-<div style="background: rgba(255,255,255,0.6); border-radius: 20px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px" aria-hidden="true">
-<span style="height: 12px; width: 50%; background: #E9E5E7; border-radius: 6px; display: block"></span>
-<span style="height: 10px; width: 75%; background: #F1EEF0; border-radius: 6px; display: block"></span>
-</div>
-<div style="background: rgba(255,255,255,0.6); border-radius: 20px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px" aria-hidden="true">
-<span style="height: 12px; width: 42%; background: #E9E5E7; border-radius: 6px; display: block"></span>
-<span style="height: 10px; width: 68%; background: #F1EEF0; border-radius: 6px; display: block"></span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- SECCIÓN VERDE CON TARJETAS EN MOVIMIENTO -->
-<section style="position: relative; overflow: hidden; background: linear-gradient(180deg, #9E0F45 0%, #C4175C 55%, #D61F69 100%); color: #FFFFFF; padding: 112px 0">
-<svg class="vm-drift" viewBox="0 0 1440 900" preserveAspectRatio="none" style="position: absolute; inset: -6%; width: 112%; height: 112%" fill="none" aria-hidden="true">
-<path class="vm-flow" d="M-100 900 C 300 600, 700 520, 1540 80" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"></path>
-<path class="vm-flow" d="M-100 960 C 340 680, 760 600, 1540 180" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"></path>
-<path class="vm-flow2" d="M-100 840 C 260 520, 640 440, 1540 -20" stroke="rgba(255,255,255,0.4)" stroke-width="2"></path>
-<path d="M-100 1020 C 380 760, 820 680, 1540 280" stroke="rgba(255,255,255,0.12)" stroke-width="1"></path>
-<path d="M-100 780 C 220 460, 600 380, 1540 -120" stroke="rgba(255,255,255,0.12)" stroke-width="1"></path>
-</svg>
-<div style="position: relative; max-width: 1000px; margin: 0 auto; padding: 0 24px; text-align: center">
-<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(38px, 5.4vw, 72px); line-height: 1.02; letter-spacing: -0.045em">Por qué los locales se pasan a su canal propio</h2>
-<div style="margin-top: 28px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; font-size: 14px; font-weight: 600">
-<span style="background: rgba(255,255,255,0.14); padding: 9px 16px; border-radius: 999px">0% de comisión</span>
-<span style="background: rgba(255,255,255,0.14); padding: 9px 16px; border-radius: 999px">Equipo de San Juan</span>
-<span style="background: rgba(255,255,255,0.14); padding: 9px 16px; border-radius: 999px">Sin contrato</span>
-</div>
-</div>
-<div style="position: relative; margin-top: 56px; display: flex; flex-direction: column; gap: 18px">
-<div data-vm-anim class="vm-marquee" style="overflow: hidden">
-<div class="vm-track vm-slow">
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">0% de comisión por pedido</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Pagás un precio fijo. Lo que vendés es tuyo.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">La plata entra directo</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Mercado Pago o transferencia, a tu cuenta, al instante.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Tus clientes quedan en tu panel</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Nombre, teléfono y qué piden. No en la app.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Sin la competencia al lado</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Tu carta sola, con tu marca y tus colores.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Promos que se aplican solas</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cupones y premios cada tantos pedidos.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Listo en 48 horas</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cargamos tu carta y te dejamos vendiendo.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Folletos con QR</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Para cada bolsa que sale de tu local.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Atención en persona</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Somos de San Juan. Vamos a tu local.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">0% de comisión por pedido</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Pagás un precio fijo. Lo que vendés es tuyo.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">La plata entra directo</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Mercado Pago o transferencia, a tu cuenta, al instante.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Tus clientes quedan en tu panel</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Nombre, teléfono y qué piden. No en la app.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Sin la competencia al lado</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Tu carta sola, con tu marca y tus colores.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Promos que se aplican solas</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cupones y premios cada tantos pedidos.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Listo en 48 horas</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cargamos tu carta y te dejamos vendiendo.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Folletos con QR</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Para cada bolsa que sale de tu local.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Atención en persona</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Somos de San Juan. Vamos a tu local.</p>
-</div>
-
-</div>
-</div>
-<div data-vm-anim class="vm-marquee" style="overflow: hidden">
-<div class="vm-track vm-slow vm-rev">
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Sin descargar nada</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Tus clientes piden desde un link en cualquier celular.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Seguís en las apps</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Y vas pasando a tu canal a quienes ya te conocen.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Saludo de cumpleaños</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Un saludo con descuento que mandás con un toque.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Reporte mensual</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cuánto vendiste por tu canal y cuánto ahorraste.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Sin contrato</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">7 días de prueba y después mes a mes.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Retiro o envío</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Vos elegís cómo entregás y tus zonas de envío.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">El pedido suena</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cada pedido nuevo avisa en tu panel.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Botón de pedir en Google</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Quien te busca en Maps te pide a vos.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Sin descargar nada</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Tus clientes piden desde un link en cualquier celular.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Seguís en las apps</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Y vas pasando a tu canal a quienes ya te conocen.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Saludo de cumpleaños</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Un saludo con descuento que mandás con un toque.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Reporte mensual</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cuánto vendiste por tu canal y cuánto ahorraste.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Sin contrato</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">7 días de prueba y después mes a mes.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Retiro o envío</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Vos elegís cómo entregás y tus zonas de envío.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">El pedido suena</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Cada pedido nuevo avisa en tu panel.</p>
-</div>
-
-<div style="flex: none; width: 300px; margin-right: 18px; background: #FDE8F0; color: #111111; border-radius: 20px; padding: 20px; box-sizing: border-box">
-<span style="width: 34px; height: 34px; border-radius: 10px; background: #D61F69; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
-<p style="margin: 14px 0 0; font-weight: 700; font-size: 17px; line-height: 1.3">Botón de pedir en Google</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: #3F3F46">Quien te busca en Maps te pide a vos.</p>
-</div>
-
-</div>
-</div>
-</div>
-</section>
-
-<!-- CALCULADORA -->
-<section id="calculadora" style="background: #F6F4F5">
-<div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px; display: flex; gap: 56px; flex-wrap: wrap; align-items: center">
-<div style="flex: 1 1 420px; min-width: 0">
-<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.04em">¿Cuánto le dejás a las apps de delivery?</h2>
-<p style="margin: 20px 0 0; font-size: 18px; line-height: 1.55; color: #55525A; max-width: 480px">Las apps se quedan con hasta un 30% de cada pedido. Mové los números con lo que vende tu local y mirá lo que podés recuperar.</p>
-</div>
-<div style="flex: 1 1 460px; min-width: 0; background: #FFFFFF; border-radius: 28px; padding: 36px; box-sizing: border-box; box-shadow: 0 30px 70px rgba(17,17,17,0.14)">
-<label for="ventas" style="display: flex; justify-content: space-between; font-weight: 600; font-size: 15px"><span>Vendés por apps, por mes</span><span style="font-variant-numeric: tabular-nums"><span id="ventasTxt">$3.000.000</span></span></label>
-<input id="ventas" type="range" min="500000" max="50000000" step="500000" value="3000000">
-<label for="pasa" style="margin-top: 22px; display: flex; justify-content: space-between; font-weight: 600; font-size: 15px"><span>Pedidos que pasan a tu canal</span><span style="font-variant-numeric: tabular-nums"><span id="pasaTxt">25%</span></span></label>
-<input id="pasa" type="range" min="10" max="60" step="5" value="25">
-<div style="margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
-<div style="background: #F5F5F5; border-radius: 18px; padding: 18px"><p style="margin: 0; font-size: 13px; color: #52525B">Hoy le pagás a las apps</p><p style="margin: 6px 0 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 26px; font-variant-numeric: tabular-nums"><span id="comisionTxt">$840.000</span></p></div>
-<div style="background: #111111; color: #FFFFFF; border-radius: 18px; padding: 18px"><p style="margin: 0; font-size: 13px; color: #D4D4D8">Recuperás cada mes</p><p style="margin: 6px 0 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 26px; font-variant-numeric: tabular-nums; color: #EC2D74"><span id="ahorroTxt">$210.000</span></p></div>
-</div>
-<p style="margin: 16px 0 0; font-size: 15px; color: #111111">En un año son <b style="font-variant-numeric: tabular-nums"><span id="anualTxt">$2.520.000</span></b> que quedan en tu local.</p>
-<p style="margin: 8px 0 0; font-size: 12px; color: #5F5F68">Cálculo estimado con una comisión del 28%.</p>
-</div>
-</div>
-</section>
-
-<!-- BENTO: PANTALLAS GRANDES -->
-<section style="padding: 112px 24px">
-<div style="max-width: 1200px; margin: 0 auto">
-<h2 style="margin: 0; max-width: 820px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.04em">La misma tecnología que las grandes cadenas, en tu local.</h2>
-
-<div style="margin-top: 48px; position: relative; border-radius: 32px; overflow: hidden; background: radial-gradient(120% 90% at 80% 20%, #6B1238 0%, #111111 45%, #111111 100%); color: #FFFFFF; min-height: 640px; display: flex; flex-wrap: wrap; align-items: flex-end">
-<svg class="vm-drift" viewBox="0 0 1200 640" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" fill="none" aria-hidden="true">
-<path class="vm-flow" d="M600 700 C 700 400, 900 250, 1300 120" stroke="rgba(236,45,116,0.25)" stroke-width="1.5"></path>
-<path class="vm-flow" d="M520 700 C 640 380, 860 200, 1300 40" stroke="rgba(236,45,116,0.18)" stroke-width="1.5"></path>
-<path class="vm-flow2" d="M680 700 C 760 440, 940 320, 1300 200" stroke="rgba(236,45,116,0.35)" stroke-width="2"></path>
-</svg>
-<div style="position: relative; z-index: 1; flex: 1 1 400px; min-width: 0; padding: 56px">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.035em; max-width: 440px">Tus clientes ya piden con el celular. Por eso tu local tiene su tienda, con tu nombre.</p>
-</div>
-<div style="position: relative; z-index: 1; flex: 1 1 420px; min-width: 0; display: flex; justify-content: center; padding-top: 56px">
-<div class="vm-float" style="width: 320px; height: 600px; margin-bottom: -60px; border-radius: 50px; background: #111111; padding: 11px; box-sizing: border-box; box-shadow: 0 50px 100px rgba(0,0,0,0.5), inset 0 0 0 2px #2A2A2E">
-<div style="height: 100%; border-radius: 40px; overflow: hidden; background: #FFFFFF; font-size: 12px; color: #111111">
-<div style="height: 210px; background: linear-gradient(160deg, #7C2D12 0%, #C2410C 60%, #F59E0B 100%); position: relative; display: flex; align-items: flex-end; padding: 18px; box-sizing: border-box">
-<svg viewBox="0 0 24 24" width="150" height="150" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: -10px; top: 10px"><path d="M4 10a8 6 0 0 1 16 0Z M3 13h18 M4 16h16v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z"></path></svg>
-<div style="color: #FFFFFF; position: relative"><p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.02em">Fuego Burgers</p><p style="margin: 2px 0 0; font-size: 12px; color: #FFEDD5">Av. Libertador · Abierto</p></div>
-</div>
-<div style="padding: 14px; display: flex; flex-direction: column; gap: 10px">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; background: #F4F4F4; padding: 4px; border-radius: 999px; font-weight: 600; text-align: center"><span style="background: #FFFFFF; border-radius: 999px; padding: 8px">Retiro</span><span style="padding: 8px; color: #5F5F68">Envío</span></div>
-<div style="display: flex; gap: 14px; font-weight: 600; border-bottom: 1px solid #EEE; padding-bottom: 8px"><span style="border-bottom: 2px solid #111111; padding-bottom: 6px">Novedades</span><span style="color: #5F5F68">Burgers</span><span style="color: #5F5F68">Papas</span><span style="color: #5F5F68">Bebidas</span></div>
-<div style="background: #FFF7ED; border-radius: 14px; padding: 12px; display: flex; gap: 10px; align-items: center"><span style="width: 30px; height: 30px; border-radius: 10px; background: #C2410C; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7"></path></svg></span><div><p style="margin: 0; font-weight: 700">Promos</p><p style="margin: 1px 0 0; color: #5F5F68">2x1 los martes</p></div></div>
-<div style="display: flex; justify-content: space-between; align-items: center; padding: 6px 0"><div><p style="margin: 0; font-weight: 700; font-size: 13px">Doble cheddar</p><p style="margin: 3px 0 0; color: #5F5F68">Dos medallones, cheddar, panceta</p><p style="margin: 4px 0 0; font-weight: 700">$12.900</p></div><span style="width: 56px; height: 56px; border-radius: 14px; background: linear-gradient(140deg, #F59E0B, #B45309); flex: none"></span></div>
-<div style="display: flex; justify-content: space-between; align-items: center; padding: 6px 0"><div><p style="margin: 0; font-weight: 700; font-size: 13px">Clásica</p><p style="margin: 3px 0 0; color: #5F5F68">Lechuga, tomate y salsa de la casa</p><p style="margin: 4px 0 0; font-weight: 700">$9.800</p></div><span style="width: 56px; height: 56px; border-radius: 14px; background: linear-gradient(140deg, #FCD34D, #D97706); flex: none"></span></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px">
-<div style="position: relative; border-radius: 32px; overflow: hidden; background: linear-gradient(140deg, #F0609A 0%, #FBCFE0 100%); min-height: 520px; padding: 44px; box-sizing: border-box; display: flex; flex-direction: column">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.15; letter-spacing: -0.03em; max-width: 360px; color: #111111">Un folleto con QR en cada bolsa que sale.</p>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.5; color: #14361F; max-width: 380px">Así pasás a tu canal a los clientes que hoy te piden por las apps.</p>
-<div style="margin-top: auto; padding-top: 32px; display: flex; justify-content: center">
-<div class="vm-bob" style="width: 230px; background: #FFFFFF; border-radius: 18px; padding: 22px; box-shadow: 0 30px 60px rgba(120,10,50,0.3); text-align: center">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 18px; color: #C2410C">La Esquina Pizzas</p>
-<p style="margin: 4px 0 0; font-size: 12px; color: #52525B">La próxima, pedinos directo</p>
-<svg viewBox="0 0 21 21" width="130" height="130" role="img" aria-label="Código QR de ejemplo" style="margin-top: 14px" shape-rendering="crispEdges"><path fill="#111111" d="M0 0h7v7H0zM2 2v3h3V2zM14 0h7v7h-7zM16 2v3h3V2zM0 14h7v7H0zM2 16v3h3v-3zM9 0h1v2H9zM11 1h2v1h-2zM8 3h2v1H8zM11 3h1v3h-1zM9 5h1v2H9zM8 8h3v1H8zM12 8h2v1h-2zM15 8h1v2h-1zM17 8h4v1h-4zM0 9h2v1H0zM3 9h3v1H3zM9 10h2v2H9zM13 10h1v1h-1zM18 10h2v2h-2zM1 11h1v2H1zM4 11h2v1H4zM12 12h3v1h-3zM16 12h1v3h-1zM8 13h2v1H8zM19 13h2v1h-2zM9 15h1v2H9zM11 14h1v3h-1zM13 15h2v1h-2zM18 15h1v2h-1zM8 18h2v1H8zM12 18h1v3h-1zM14 17h3v1h-3zM19 18h2v3h-2zM15 19h2v2h-2zM9 20h2v1H9z"></path></svg>
-<p style="margin: 10px 0 0; font-size: 13px; font-weight: 700; color: #111111">Cada 5 pedidos, 15% off</p>
-</div>
-</div>
-</div>
-
-<div style="position: relative; border-radius: 32px; overflow: hidden; background: #F1ECEE; min-height: 520px; padding: 44px; box-sizing: border-box; display: flex; flex-direction: column">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.15; letter-spacing: -0.03em; max-width: 380px">Cada pedido suena y entra ordenado. Nada de chats sueltos.</p>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.5; color: #55525A; max-width: 380px">Lo marcás listo y le avisás al cliente por WhatsApp con un toque.</p>
-<div style="margin-top: auto; padding-top: 32px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
-<div style="display: flex; justify-content: space-between; align-items: center"><p style="margin: 0; font-weight: 700; font-size: 16px">Pedidos</p><span style="display: inline-flex; align-items: center; gap: 8px; color: #52525B; font-size: 13px"><span class="vm-pulse" style="width: 8px; height: 8px; border-radius: 999px; background: #22C55E; display: inline-block"></span>En vivo</span></div>
-<div style="background: #FFFFFF; border: 2px solid #111111; border-radius: 18px; padding: 16px; box-shadow: 0 20px 40px rgba(17,17,17,0.12)">
-<div style="display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap"><p style="margin: 0; font-weight: 700">#128 · Sofía <span style="margin-left: 6px; font-size: 12px; font-weight: 600; background: #DBEAFE; color: #1E40AF; padding: 2px 8px; border-radius: 999px">nuevo</span></p><p style="margin: 0; font-weight: 700">$22.400</p></div>
-<p style="margin: 6px 0 0; color: #52525B">Envío · Santa Lucía · Mercado Pago</p>
-<span style="margin-top: 12px; display: inline-block; background: #111111; color: #FFFFFF; padding: 9px 16px; border-radius: 999px; font-weight: 600; font-size: 13px">Empezar a preparar</span>
-</div>
-<div style="background: #FFFFFF; border-radius: 18px; padding: 16px">
-<div style="display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap"><p style="margin: 0; font-weight: 700">#127 · Martín <span style="margin-left: 6px; font-size: 12px; font-weight: 600; background: #FEF3C7; color: #92400E; padding: 2px 8px; border-radius: 999px">preparando</span></p><p style="margin: 0; font-weight: 700">$14.000</p></div>
-<p style="margin: 6px 0 0; color: #52525B">Retiro · Efectivo · Cupón PROMO10</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- COMPARACION -->
-<section style="background: #F5F5F5">
-<div style="max-width: 960px; margin: 0 auto; padding: 112px 24px">
-<h2 style="margin: 0; text-align: center; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1.06; letter-spacing: -0.04em">Apps de delivery o tu canal propio</h2>
-<div style="margin-top: 48px; overflow-x: auto; background: #FFFFFF; border-radius: 24px; box-shadow: 0 20px 50px rgba(17,17,17,0.08)">
-<table style="width: 100%; min-width: 560px; border-collapse: collapse; font-size: 16px">
-<thead><tr style="text-align: left"><th style="padding: 22px 24px; font-weight: 600"></th><th style="padding: 22px 24px; font-weight: 600; color: #52525B">Apps de delivery</th><th style="padding: 22px 24px; font-weight: 700; color: #B3124F; background: #FDE8F0">vosmandá</th></tr></thead>
-<tbody>
-<tr style="border-top: 1px solid #E7E7E9"><td style="padding: 18px 24px; font-weight: 600">Comisión por pedido</td><td style="padding: 18px 24px; color: #52525B">Hasta 30%</td><td style="padding: 18px 24px; font-weight: 700; background: #FDE8F0">0%</td></tr>
-<tr style="border-top: 1px solid #E7E7E9"><td style="padding: 18px 24px; font-weight: 600">Los datos del cliente</td><td style="padding: 18px 24px; color: #52525B">Son de la app</td><td style="padding: 18px 24px; font-weight: 700; background: #FDE8F0">Son tuyos</td></tr>
-<tr style="border-top: 1px solid #E7E7E9"><td style="padding: 18px 24px; font-weight: 600">La competencia al lado</td><td style="padding: 18px 24px; color: #52525B">Sí</td><td style="padding: 18px 24px; font-weight: 700; background: #FDE8F0">No</td></tr>
-<tr style="border-top: 1px solid #E7E7E9"><td style="padding: 18px 24px; font-weight: 600">Cuándo cobrás</td><td style="padding: 18px 24px; color: #52525B">Cuando liquidan</td><td style="padding: 18px 24px; font-weight: 700; background: #FDE8F0">Al instante</td></tr>
-<tr style="border-top: 1px solid #E7E7E9"><td style="padding: 18px 24px; font-weight: 600">Promos para que vuelvan</td><td style="padding: 18px 24px; color: #52525B">Las paga el local</td><td style="padding: 18px 24px; font-weight: 700; background: #FDE8F0">Automáticas, incluidas</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-</section>
-
-<!-- PRECIOS -->
-<section id="precios">
-<div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px">
-<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.04em">Un precio fijo. Sin comisión por pedido.</h2>
-<p style="margin: 16px 0 0; font-size: 18px; color: #52525B">7 días de prueba sin pagar. Sin contrato: si no te sirve, lo cortás.</p>
-<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
-<div class="vm-card" style="background: #F5F5F5; border-radius: 28px; padding: 40px; display: flex; flex-direction: column">
-<p style="margin: 0; font-weight: 700; font-size: 20px">Base</p>
-<p style="margin: 8px 0 0; color: #52525B">Tu canal de pedidos completo.</p>
-<p style="margin: 28px 0 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: clamp(40px, 11vw, 52px); white-space: nowrap; letter-spacing: -0.04em">$50.000<span style="font-size: 18px; font-weight: 600; color: #52525B; letter-spacing: 0"> /mes</span></p>
-<p style="margin: 6px 0 0; font-size: 15px; font-weight: 600; color: #B3124F">Los primeros 7 días, gratis.</p>
-<ul style="margin: 28px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; flex: 1">
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Tienda online con tu carta y tu marca</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Cobros con Mercado Pago y transferencia</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Panel de pedidos en vivo y clientes</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Cupones y premios automáticos, saludos de cumpleaños</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Folletos con QR para tus bolsas</li>
+<main id="inicio">
+<section class="hero">
+<div class="wrap hero-g">
+<div>
+<span class="pill">Pedidos, ya. Comisión, nunca.</span>
+<h1>Tu local vende por su <em>propia tienda</em>, sin pagar comisión.</h1>
+<p class="lead">Tus clientes piden desde tu link, pagan con Mercado Pago o transferencia y siguen el pedido en el celular. Vos lo ves entrar en tu panel. Y si querés, te la armamos nosotros.</p>
+<div class="ctas">
+<a class="btn btn-p" href="https://vosmanda.vercel.app/alta">Probá 7 días gratis →</a>
+<a class="btn btn-o" href="https://vosmanda.vercel.app/la-esquina">Ver una tienda de ejemplo</a>
+</div>
+<ul class="checks">
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>7 días gratis</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>0% de comisión por pedido</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Sin contrato</li>
 </ul>
-<a class="vm-btn" href="#demo" style="margin-top: 32px; text-align: center; padding: 16px; border-radius: 14px; border: 2px solid #111111; color: #111111; font-weight: 700; text-decoration: none">Probar 7 días gratis</a>
 </div>
-<div class="vm-card" style="position: relative; overflow: hidden; background: #111111; color: #FFFFFF; border-radius: 28px; padding: 40px; display: flex; flex-direction: column">
-<svg viewBox="0 0 400 600" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" fill="none" aria-hidden="true"><path class="vm-flow" d="M-20 620 C 120 420, 240 300, 440 80" stroke="rgba(236,45,116,0.2)" stroke-width="1.5"></path><path class="vm-flow2" d="M40 640 C 160 460, 280 360, 460 160" stroke="rgba(236,45,116,0.3)" stroke-width="1.5"></path></svg>
-<div style="position: relative; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><p style="margin: 0; font-weight: 700; font-size: 20px">Crecimiento</p><span style="background: #EC2D74; color: #111111; font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 999px">Te traemos clientes</span></div>
-<p style="position: relative; margin: 8px 0 0; color: #D4D4D8">Todo lo de Base, más quien te mueva las ventas.</p>
-<p style="position: relative; margin: 28px 0 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: clamp(40px, 11vw, 52px); white-space: nowrap; letter-spacing: -0.04em">$150.000<span style="font-size: 18px; font-weight: 600; color: #D4D4D8; letter-spacing: 0"> /mes</span></p>
-<ul style="position: relative; margin: 28px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; flex: 1">
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Todo el plan Base</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Anuncios en Instagram y Facebook para tu zona</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Fotos y videos de tus platos cada mes</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Tu perfil de Google Maps con botón de pedir</li>
-<li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Reporte mensual: cuánto vendiste y cuánto ahorraste</li>
+
+<div class="scene" aria-label="Ejemplo de una tienda en el celular y del panel de pedidos del local">
+<div class="panel" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i><span style="margin-left:8px">Panel · Pedidos en vivo</span></div>
+<div class="cols">
+<div class="col"><h4>Nuevos <b>2</b></h4>
+<div class="ord new"><div class="r"><span>Lucía M.</span><span>$18.400</span></div><div class="s">#312 · Envío · 21:04</div><span class="tag mp">Pagado con MP</span></div>
+<div class="ord"><div class="r"><span>Martín G.</span><span>$9.500</span></div><div class="s">#311 · Retiro · 21:01</div><span class="tag mp">Transferencia</span></div>
+</div>
+<div class="col"><h4>En cocina <b>2</b></h4>
+<div class="ord"><div class="r"><span>Sofía R.</span><span>$22.800</span></div><div class="s">#309 · Envío · 20:52</div></div>
+<div class="ord"><div class="r"><span>Pablo D.</span><span>$11.200</span></div><div class="s">#308 · Retiro · 20:49</div></div>
+</div>
+<div class="col"><h4>Listos <b>1</b></h4>
+<div class="ord"><div class="r"><span>Ana T.</span><span>$14.000</span></div><div class="s">#306 · Envío · 20:40</div><span class="tag ok">En camino</span></div>
+</div>
+</div>
+</div>
+
+<div class="phone" aria-hidden="true"><div class="screen">
+<div class="notch"></div>
+<div class="cover" style="background-image:url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=70')">
+<div class="shop"><span class="av">L</span><div><b>La Esquina Pizzas</b><small>Abierto · Envío o retiro</small></div></div>
+</div>
+<div class="chips"><span class="on">Todo</span><span>Pizzas</span><span>Empanadas</span><span>Burgers</span></div>
+<div class="promo">Cada 5 pedidos, el sexto con 15% off</div>
+<div class="cats">
+<div class="cat" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=70')"><span>Pizzas</span></div>
+<div class="cat" style="background-image:url('https://images.unsplash.com/photo-1769254870299-338bfd99aabd?auto=format&fit=crop&w=400&q=70')"><span>Empanadas</span></div>
+<div class="cat" style="background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=70')"><span>Hamburguesas</span></div>
+<div class="cat" style="background-image:url('https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=400&q=70')"><span>Sándwiches</span></div>
+</div>
+<div class="cart"><span>2 productos</span><span>$18.400 · Ver pedido</span></div>
+</div></div>
+
+<div class="toast" aria-hidden="true"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></i><div><b>Pedido nuevo #312</b><span style="color:#6B6670">Pagado · $18.400</span></div></div>
+<p class="demo-note">Tienda y pedidos de ejemplo.</p>
+</div>
+</div>
+</section>
+
+<section class="sec" id="como-funciona">
+<div class="wrap">
+<h2 class="h2">Cómo funciona</h2>
+<p class="sub">De la carta a tu primer pedido sin comisión, en cuatro pasos.</p>
+<div class="steps">
+<article class="step"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=70')"></div><div class="tx"><span class="n">1</span><h3>Armamos tu tienda</h3><p>Con tu carta, tus fotos, tus precios y tus zonas de envío. La creás vos en minutos o te la cargamos nosotros.</p></div></article>
+<article class="step"><div class="ph ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg></div><div class="tx"><span class="n">2</span><h3>Compartís tu link</h3><p>En la bio de Instagram, en Google Maps y en el folleto con QR que va en cada bolsa.</p></div></article>
+<article class="step"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=600&q=70')"></div><div class="tx"><span class="n">3</span><h3>El cliente pide y paga</h3><p>Elige, paga con Mercado Pago o transferencia y sigue su pedido desde el celular.</p></div></article>
+<article class="step"><div class="ph ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg></div><div class="tx"><span class="n">4</span><h3>Te llega al panel</h3><p>Lo ves en vivo, lo marcás en cocina o listo, y el cliente se entera solo.</p></div></article>
+</div>
+</div>
+</section>
+
+<section class="sec alt" id="funciones">
+<div class="wrap">
+<h2 class="h2">Todo lo que necesita tu local</h2>
+<p class="sub">Sin descargar nada: tus clientes piden desde cualquier celular.</p>
+<div class="feats">
+<article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16v10H4z"/><path d="M3 10l2-6h14l2 6"/><path d="M10 20v-5h4v5"/></svg></span><h3>Tienda con tu marca</h3><p>Tu logo, tus fotos, tu carta y tu link. Sin la competencia al lado.</p></article>
+<article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg></span><h3>Pedidos en vivo</h3><p>Un panel simple para ver, preparar y despachar cada pedido.</p></article>
+<article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><h3>Cobro directo a tu cuenta</h3><p>Mercado Pago y transferencia. La plata entra a tu cuenta, no pasa por nosotros.</p></article>
+<article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3>Zonas de envío en el mapa</h3><p>El cliente marca su casa y el envío se calcula solo según la distancia.</p></article>
+<article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><h3>Clientes que vuelven</h3><p>Guardás sus datos y les mandás cupones y premios para que te vuelvan a pedir.</p></article>
+<article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B3124F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg></span><h3>Folleto con QR</h3><p>Listo para imprimir y meter en cada bolsa, también en los pedidos de las apps.</p></article>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap why">
+<div class="why-img" role="img" aria-label="Empanadas recién horneadas" style="background-image:url('https://images.unsplash.com/photo-1774971343509-d575ec6bd3af?auto=format&fit=crop&w=900&q=70')"></div>
+<div>
+<h2 class="h2">No te damos solo la herramienta. Te armamos todo.</h2>
+<p class="sub">Hay plataformas más baratas donde tenés que hacer todo vos. Con vosmandá, somos un equipo de San Juan que te arma la tienda y te ayuda a vender.</p>
+<div class="cmp" role="table" aria-label="Comparación">
+<div class="row" role="row"><span role="columnheader"></span><span role="columnheader">Hacerlo vos</span><span role="columnheader">vosmandá</span></div>
+<div class="row" role="row"><span role="cell">Cargar la carta y las fotos</span><span role="cell" class="no">Vos</span><span role="cell" class="yes">Nosotros</span></div>
+<div class="row" role="row"><span role="cell">Folleto con QR para las bolsas</span><span role="cell" class="no">Vos</span><span role="cell" class="yes">Nosotros</span></div>
+<div class="row" role="row"><span role="cell">Anuncios en Instagram y Facebook</span><span role="cell" class="no">Vos</span><span role="cell" class="yes">Nosotros*</span></div>
+<div class="row" role="row"><span role="cell">Te enseñamos en tu local</span><span role="cell" class="no">No</span><span role="cell" class="yes">Sí</span></div>
+</div>
+<p class="fine">* En el plan Crecimiento.</p>
+</div>
+</div>
+</section>
+
+<section class="sec alt" id="precios">
+<div class="wrap">
+<h2 class="h2">Un precio fijo. Cero comisión por pedido.</h2>
+<p class="sub">Probás 7 días gratis y después pagás mes a mes. Si no te sirve, lo cortás.</p>
+<div class="plans">
+<article class="plan">
+<h3>Base</h3>
+<p class="d">Tu canal de pedidos completo, armado por nosotros.</p>
+<p class="price">$50.000<small> /mes</small></p>
+<p class="free">Los primeros 7 días, gratis.</p>
+<ul>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Tienda online con tu carta, fotos y marca</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Te cargamos la carta y te enseñamos a usarla</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Cobros con Mercado Pago y transferencia</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Panel de pedidos en vivo y zonas de envío</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Clientes guardados, cupones y premios</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Folleto con QR para tus bolsas</li>
 </ul>
-<a class="vm-btn" href="#demo" style="position: relative; margin-top: 32px; text-align: center; padding: 16px; border-radius: 14px; background: #EC2D74; color: #111111; font-weight: 700; text-decoration: none">Quiero crecer</a>
+<a class="btn btn-o" href="https://vosmanda.vercel.app/alta">Probá 7 días gratis</a>
+</article>
+<article class="plan dk">
+<h3>Crecimiento</h3>
+<p class="d">Todo lo de Base, más quien te mueva las ventas.</p>
+<p class="price">$150.000<small> /mes</small></p>
+<p class="free">Te traemos clientes nuevos.</p>
+<ul>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Todo el plan Base</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Anuncios en Instagram y Facebook para tu zona</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Fotos y videos de tus platos cada mes</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Tu perfil de Google Maps con botón de pedir</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EC2D74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Reporte mensual: cuánto vendiste y cuánto ahorraste</li>
+</ul>
+<a class="btn btn-p" href="https://wa.me/5492644774889?text=Hola%2C%20quiero%20el%20plan%20Crecimiento%20de%20vosmand%C3%A1">Hablemos por WhatsApp</a>
+</article>
 </div>
-</div>
-<p style="margin: 20px 0 0; font-size: 14px; color: #52525B">La plata de los anuncios la pone el local y se maneja desde su propia cuenta.</p>
-</div>
-</section>
-
-<!-- CREENCIAS -->
-<section style="background: #F6F4F5">
-<div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px; display: flex; gap: 56px; flex-wrap: wrap; align-items: flex-start">
-<div style="flex: 1 1 360px; min-width: 0">
-<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.04em">3 cosas en las que creemos</h2>
-<div style="margin-top: 32px; background: #FFFFFF; border-radius: 22px; padding: 20px; display: flex; gap: 14px; align-items: center; max-width: 360px">
-<svg width="52" height="52" viewBox="0 0 100 100" aria-hidden="true" style="flex: none"><defs><mask id="vmlogo1"><rect width="100" height="100" fill="#fff"/><path d="M12 40 A9.5 9.5 0 0 0 31 40 A9.5 9.5 0 0 0 50 40 A9.5 9.5 0 0 0 69 40 A9.5 9.5 0 0 0 88 40" fill="none" stroke="#000" stroke-width="6.5" stroke-linecap="round"/><path d="M42 93 V77 A8 8 0 0 1 58 77 V93 Z" fill="#000"/></mask></defs><rect x="6" y="8" width="88" height="84" rx="22" fill="#EC2D74" mask="url(#vmlogo1)"/></svg>
-<div><p style="margin: 0; font-weight: 700">El equipo de vosmandá</p><p style="margin: 2px 0 0; font-size: 14px; color: #55525A">De San Juan, para los locales de San Juan</p></div>
-</div>
-</div>
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column">
-<div style="padding: 32px 0; border-top: 1px solid #E2DDE0">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em">Preferimos que vendas más a cobrarte por cada pedido.</p>
-<p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #55525A">Por eso cobramos un precio fijo. Cada peso que vendés por tu canal queda en tu caja.</p>
-</div>
-<div style="padding: 32px 0; border-top: 1px solid #E2DDE0">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em">Un local de barrio merece la tecnología de una cadena.</p>
-<p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #55525A">Las cadenas tienen equipos enteros para su app y su web. Nosotros somos ese equipo para tu local: vamos, te armamos todo y te atendemos el teléfono.</p>
-</div>
-<div style="padding: 32px 0; border-top: 1px solid #E2DDE0; border-bottom: 1px solid #E2DDE0">
-<p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em">Lo que armás es tuyo.</p>
-<p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #55525A">Tus clientes, tu carta y tus números. Si un día te vas, te llevás la lista de clientes.</p>
-</div>
-</div>
+<p class="fine">La plata de los anuncios la pone el local y se maneja desde su propia cuenta. Mercado Pago cobra su propia tarifa por cada pago.</p>
 </div>
 </section>
 
-<!-- PREGUNTAS -->
-<section id="preguntas">
-<div style="max-width: 820px; margin: 0 auto; padding: 112px 24px">
-<h2 style="margin: 0 0 40px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1.06; letter-spacing: -0.04em">Preguntas frecuentes</h2>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<details style="background: #F5F5F5; border-radius: 18px; padding: 22px 24px"><summary style="font-weight: 700; font-size: 18px">¿Mis clientes tienen que descargar algo?</summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #52525B">No. Entran desde un link o un QR, eligen y piden. Funciona en cualquier celular.</p></details>
-<details style="background: #F5F5F5; border-radius: 18px; padding: 22px 24px"><summary style="font-weight: 700; font-size: 18px">¿Tengo que dejar PedidosYa?</summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #52525B">No. Seguís en las apps y vas pasando a tu canal a los clientes que ya te conocen, con el folleto en cada bolsa.</p></details>
-<details style="background: #F5F5F5; border-radius: 18px; padding: 22px 24px"><summary style="font-weight: 700; font-size: 18px">¿Quién cobra la plata?</summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #52525B">Vos. Mercado Pago y las transferencias van directo a tu cuenta. Nosotros no tocamos tu plata.</p></details>
-<details style="background: #F5F5F5; border-radius: 18px; padding: 22px 24px"><summary style="font-weight: 700; font-size: 18px">¿Y si no sé de tecnología?</summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #52525B">Si usás WhatsApp, usás vosmandá. Nosotros cargamos todo y te enseñamos en tu local.</p></details>
-<details style="background: #F5F5F5; border-radius: 18px; padding: 22px 24px"><summary style="font-weight: 700; font-size: 18px">¿Hay contrato?</summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #52525B">No. Probás 7 días sin pagar y después es mes a mes.</p></details>
+<section class="sec" id="preguntas">
+<div class="wrap">
+<h2 class="h2">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Cobran comisión por pedido?</summary><p>No. Pagás un precio fijo por mes y cada peso que vendés por tu tienda es tuyo.</p></details>
+<details><summary>¿Tengo que dejar PedidosYa?</summary><p>No. Seguís en las apps y vas pasando a tu tienda a los clientes que ya te conocen, con el folleto con QR en cada bolsa.</p></details>
+<details><summary>¿Quién cobra la plata?</summary><p>Vos. Mercado Pago y las transferencias van directo a tu cuenta. Nosotros no tocamos tu plata.</p></details>
+<details><summary>¿Mis clientes tienen que descargar algo?</summary><p>No. Entran desde un link o un QR, eligen, pagan y siguen su pedido. Funciona en cualquier celular.</p></details>
+<details><summary>¿Y si no sé de tecnología?</summary><p>Te la armamos nosotros y te enseñamos en tu local. Si usás WhatsApp, podés usar vosmandá.</p></details>
+<details><summary>¿Hay contrato?</summary><p>No. Probás 7 días gratis y después es mes a mes.</p></details>
 </div>
 </div>
 </section>
 
-<!-- CTA FINAL -->
-<section id="demo" style="padding: 0 24px 112px">
-<div style="position: relative; max-width: 1200px; margin: 0 auto; border-radius: 36px; overflow: hidden; background: linear-gradient(120deg, #9E0F45 0%, #C4175C 50%, #D61F69 100%); color: #FFFFFF; text-align: center; padding: 104px 24px">
-<svg class="vm-drift" viewBox="0 0 1200 520" preserveAspectRatio="none" style="position: absolute; inset: -6%; width: 112%; height: 112%" fill="none" aria-hidden="true">
-<path class="vm-flow" d="M-50 520 C 300 380, 600 300, 1250 40" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"></path>
-<path class="vm-flow" d="M-50 580 C 320 440, 640 360, 1250 120" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"></path>
-<path class="vm-flow2" d="M-50 460 C 280 320, 560 240, 1250 -40" stroke="rgba(255,255,255,0.45)" stroke-width="2"></path>
-</svg>
-<div style="position: relative">
-<h2 style="margin: 0 auto; max-width: 860px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: clamp(38px, 5.4vw, 72px); line-height: 1.02; letter-spacing: -0.045em">La forma más simple de vender más por tu cuenta.</h2>
-<p style="margin: 20px auto 0; max-width: 560px; font-size: 19px; line-height: 1.5; color: #FDE8F0">Escribinos y te mostramos tu tienda armada con tu carta, sin compromiso.</p>
-<div style="margin-top: 36px; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
-<a class="vm-btn" href="https://wa.me/5492644774889" style="display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 14px; background: #111111; color: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.3A8.5 8.5 0 1 1 21 12z"></path></svg>Hablar por WhatsApp</a>
-<a class="vm-btn" href="https://manda-plum.vercel.app/la-esquina" style="display: inline-flex; align-items: center; height: 56px; padding: 0 28px; border-radius: 14px; background: #FFFFFF; color: #111111; font-weight: 700; font-size: 16px; text-decoration: none">Ver una tienda de ejemplo</a>
+<section style="padding:0 0 40px">
+<div class="wrap">
+<div class="end">
+<div>
+<h2>Probá tu tienda propia 7 días gratis.</h2>
+<p>La armás en minutos, o te la armamos nosotros. Somos de San Juan.</p>
+<div class="ctas">
+<a class="btn btn-p" href="https://vosmanda.vercel.app/alta">Probá gratis →</a>
+<a class="btn" style="border:1.5px solid #4A454D;color:#fff" href="https://wa.me/5492644774889">Escribinos por WhatsApp</a>
+</div>
+</div>
+<div class="imgs" aria-hidden="true">
+<div style="background-image:url('https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&w=400&q=70')"></div>
+<div style="background-image:url('https://images.unsplash.com/photo-1769254870299-338bfd99aabd?auto=format&fit=crop&w=400&q=70')"></div>
+<div style="background-image:url('https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=70')"></div>
+<div style="background-image:url('https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=70')"></div>
 </div>
 </div>
 </div>
 </section>
+</main>
 
-<!-- FOOTER -->
-<footer style="background: #111111; color: #A1A1AA">
-<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; gap: 24px; flex-wrap: wrap; justify-content: space-between; align-items: center; font-size: 14px">
-<span style="display: flex; align-items: center; gap: 9px"><svg viewBox="0 0 445.65 100" height="34" width="152" aria-hidden="true" style="flex: none; display: block"><defs><mask id="vmlogo2"><rect width="100" height="100" fill="#fff"/><path d="M12 40 A9.5 9.5 0 0 0 31 40 A9.5 9.5 0 0 0 50 40 A9.5 9.5 0 0 0 69 40 A9.5 9.5 0 0 0 88 40" fill="none" stroke="#000" stroke-width="6.5" stroke-linecap="round"/><path d="M42 93 V77 A8 8 0 0 1 58 77 V93 Z" fill="#000"/></mask></defs><rect x="6" y="8" width="88" height="84" rx="22" fill="#EC2D74" mask="url(#vmlogo2)"/><path d="M137.03 67.5 122.16 33.69H132.2L142.95 61.55H137.93L148.71 33.69H158.47L143.59 67.5Z M176.5 68.23Q171.4 68.23 167.3 65.89Q163.2 63.55 160.8 59.52Q158.4 55.49 158.4 50.52Q158.4 45.55 160.79 41.6Q163.18 37.64 167.28 35.3Q171.39 32.95 176.48 32.95Q181.62 32.95 185.72 35.27Q189.81 37.59 192.21 41.57Q194.61 45.55 194.61 50.52Q194.61 55.49 192.22 59.52Q189.83 63.55 185.74 65.89Q181.64 68.23 176.5 68.23ZM176.48 59.66Q179.07 59.66 181.05 58.5Q183.02 57.35 184.12 55.28Q185.21 53.2 185.21 50.54Q185.21 47.88 184.08 45.86Q182.95 43.84 181.01 42.69Q179.07 41.53 176.48 41.53Q173.96 41.53 171.98 42.69Q170 43.86 168.9 45.88Q167.8 47.9 167.8 50.56Q167.8 53.2 168.9 55.28Q170 57.35 171.98 58.5Q173.96 59.66 176.48 59.66Z M211.06 68.29Q208.15 68.29 205.41 67.53Q202.66 66.77 200.34 65.37Q198.02 63.98 196.34 62.04L201.82 56.51Q203.55 58.45 205.84 59.46Q208.14 60.46 210.94 60.46Q213.18 60.46 214.34 59.81Q215.5 59.15 215.5 57.91Q215.5 56.51 214.27 55.76Q213.04 55 211.09 54.45Q209.15 53.9 207 53.26Q204.85 52.62 202.89 51.52Q200.94 50.42 199.72 48.49Q198.49 46.55 198.49 43.49Q198.49 40.25 200.09 37.88Q201.68 35.51 204.6 34.19Q207.52 32.87 211.53 32.87Q215.71 32.87 219.12 34.33Q222.52 35.79 224.73 38.71L219.23 44.24Q217.69 42.39 215.75 41.54Q213.81 40.69 211.62 40.69Q209.55 40.69 208.48 41.31Q207.4 41.93 207.4 43.07Q207.4 44.31 208.62 45.01Q209.85 45.71 211.79 46.24Q213.74 46.76 215.88 47.44Q218.02 48.11 219.97 49.29Q221.91 50.47 223.13 52.43Q224.36 54.39 224.36 57.52Q224.36 62.48 220.77 65.38Q217.18 68.29 211.06 68.29Z M229.42 67.5V33.69H238.62V67.5ZM251.47 67.5V47.55Q251.47 44.59 249.63 42.95Q247.79 41.3 245.08 41.3Q243.22 41.3 241.77 42.05Q240.32 42.79 239.47 44.18Q238.62 45.57 238.62 47.55L235.03 45.8Q235.03 41.86 236.76 39.01Q238.48 36.16 241.42 34.57Q244.36 32.99 248.04 32.99Q251.59 32.99 254.45 34.56Q257.31 36.14 258.99 38.98Q260.67 41.83 260.67 45.78V67.5ZM273.52 67.5V47.55Q273.52 44.59 271.68 42.95Q269.84 41.3 267.13 41.3Q265.33 41.3 263.85 42.05Q262.37 42.79 261.52 44.18Q260.67 45.57 260.67 47.55L255.4 46.31Q255.67 42.21 257.56 39.25Q259.46 36.28 262.55 34.63Q265.64 32.99 269.42 32.99Q273.18 32.99 276.18 34.58Q279.19 36.17 280.95 39.1Q282.72 42.02 282.72 46.11V67.5Z M303.2 68.2Q298.58 68.2 294.89 65.89Q291.21 63.58 289.08 59.61Q286.96 55.63 286.96 50.65Q286.96 45.61 289.08 41.63Q291.21 37.64 294.89 35.32Q298.58 32.99 303.2 32.99Q306.84 32.99 309.71 34.48Q312.58 35.96 314.32 38.57Q316.06 41.18 316.18 44.5V56.69Q316.06 60.01 314.34 62.62Q312.63 65.22 309.73 66.71Q306.84 68.2 303.2 68.2ZM304.91 59.73Q308.76 59.73 311.12 57.17Q313.49 54.6 313.49 50.59Q313.49 47.9 312.42 45.84Q311.35 43.79 309.43 42.62Q307.5 41.46 304.93 41.46Q302.41 41.46 300.48 42.62Q298.56 43.79 297.45 45.85Q296.34 47.92 296.34 50.59Q296.34 53.27 297.44 55.34Q298.54 57.4 300.47 58.57Q302.41 59.73 304.91 59.73ZM313.01 67.5V58.42L314.48 50.17L313.01 42V33.69H322.13V67.5Z M351.91 67.5V48.13Q351.91 45.1 350.02 43.2Q348.13 41.3 345.19 41.3Q343.19 41.3 341.64 42.16Q340.1 43.02 339.24 44.57Q338.37 46.11 338.37 48.13L334.78 46.27Q334.78 42.33 336.51 39.35Q338.23 36.37 341.27 34.68Q344.31 32.99 348.16 32.99Q351.9 32.99 354.83 34.84Q357.76 36.7 359.44 39.69Q361.12 42.69 361.12 46.08V67.5ZM329.16 67.5V33.69H338.37V67.5Z M381.74 68.2Q377.05 68.2 373.34 65.89Q369.63 63.58 367.49 59.61Q365.36 55.63 365.36 50.64Q365.36 45.58 367.49 41.61Q369.63 37.64 373.32 35.32Q377.02 32.99 381.74 32.99Q385.39 32.99 388.31 34.48Q391.22 35.96 393.01 38.57Q394.81 41.18 394.93 44.5V56.51Q394.81 59.84 393.04 62.49Q391.27 65.14 388.33 66.67Q385.39 68.2 381.74 68.2ZM383.31 59.73Q385.9 59.73 387.81 58.57Q389.72 57.4 390.8 55.35Q391.89 53.29 391.89 50.59Q391.89 47.88 390.81 45.84Q389.73 43.8 387.81 42.63Q385.9 41.46 383.35 41.46Q380.81 41.46 378.89 42.63Q376.97 43.81 375.85 45.86Q374.74 47.92 374.74 50.59Q374.74 53.27 375.83 55.34Q376.93 57.4 378.88 58.56Q380.83 59.73 383.31 59.73ZM400.53 67.5H391.41V58.42L392.88 50.17L391.33 42V16.89H400.53Z M421.71 68.2Q417.09 68.2 413.4 65.89Q409.72 63.58 407.59 59.61Q405.47 55.63 405.47 50.65Q405.47 45.61 407.59 41.63Q409.72 37.64 413.4 35.32Q417.09 32.99 421.71 32.99Q425.35 32.99 428.22 34.48Q431.09 35.96 432.83 38.57Q434.57 41.18 434.69 44.5V56.69Q434.57 60.01 432.85 62.62Q431.14 65.22 428.24 66.71Q425.35 68.2 421.71 68.2ZM423.42 59.73Q427.27 59.73 429.63 57.17Q432 54.6 432 50.59Q432 47.9 430.93 45.84Q429.86 43.79 427.94 42.62Q426.01 41.46 423.44 41.46Q420.92 41.46 418.99 42.62Q417.07 43.79 415.96 45.85Q414.85 47.92 414.85 50.59Q414.85 53.27 415.95 55.34Q417.05 57.4 418.98 58.57Q420.92 59.73 423.42 59.73ZM431.52 67.5V58.42L432.99 50.17L431.52 42V33.69H440.64V67.5ZM419.76 29.37 416.26 25.04 426.31 14.12 432.22 21.25Z" fill="#FFFFFF"/></svg></span>
-<nav aria-label="Pie" style="display: flex; gap: 24px; flex-wrap: wrap">
-<a href="#producto" style="color: #A1A1AA; text-decoration: none; display: inline-block; padding: 14px 0">Producto</a>
-<a href="#precios" style="color: #A1A1AA; text-decoration: none; display: inline-block; padding: 14px 0">Precios</a>
-<a href="#preguntas" style="color: #A1A1AA; text-decoration: none; display: inline-block; padding: 14px 0">Preguntas</a>
-<a href="https://manda-plum.vercel.app/la-esquina" style="color: #A1A1AA; text-decoration: none; display: inline-block; padding: 14px 0">Tienda de ejemplo</a>
+<footer>
+<div class="wrap">
+<svg viewBox="0 0 445.65 100" width="107" height="24" role="img" aria-label="vosmandá"><defs><mask id="lg2"><rect width="100" height="100" fill="#fff"/><path d="M12 40 A9.5 9.5 0 0 0 31 40 A9.5 9.5 0 0 0 50 40 A9.5 9.5 0 0 0 69 40 A9.5 9.5 0 0 0 88 40" fill="none" stroke="#000" stroke-width="6.5" stroke-linecap="round"/><path d="M42 93 V77 A8 8 0 0 1 58 77 V93 Z" fill="#000"/></mask></defs><rect x="6" y="8" width="88" height="84" rx="22" fill="#EC2D74" mask="url(#lg2)"/><path d="M137.03 67.5 122.16 33.69H132.2L142.95 61.55H137.93L148.71 33.69H158.47L143.59 67.5Z M176.5 68.23Q171.4 68.23 167.3 65.89Q163.2 63.55 160.8 59.52Q158.4 55.49 158.4 50.52Q158.4 45.55 160.79 41.6Q163.18 37.64 167.28 35.3Q171.39 32.95 176.48 32.95Q181.62 32.95 185.72 35.27Q189.81 37.59 192.21 41.57Q194.61 45.55 194.61 50.52Q194.61 55.49 192.22 59.52Q189.83 63.55 185.74 65.89Q181.64 68.23 176.5 68.23ZM176.48 59.66Q179.07 59.66 181.05 58.5Q183.02 57.35 184.12 55.28Q185.21 53.2 185.21 50.54Q185.21 47.88 184.08 45.86Q182.95 43.84 181.01 42.69Q179.07 41.53 176.48 41.53Q173.96 41.53 171.98 42.69Q170 43.86 168.9 45.88Q167.8 47.9 167.8 50.56Q167.8 53.2 168.9 55.28Q170 57.35 171.98 58.5Q173.96 59.66 176.48 59.66Z M211.06 68.29Q208.15 68.29 205.41 67.53Q202.66 66.77 200.34 65.37Q198.02 63.98 196.34 62.04L201.82 56.51Q203.55 58.45 205.84 59.46Q208.14 60.46 210.94 60.46Q213.18 60.46 214.34 59.81Q215.5 59.15 215.5 57.91Q215.5 56.51 214.27 55.76Q213.04 55 211.09 54.45Q209.15 53.9 207 53.26Q204.85 52.62 202.89 51.52Q200.94 50.42 199.72 48.49Q198.49 46.55 198.49 43.49Q198.49 40.25 200.09 37.88Q201.68 35.51 204.6 34.19Q207.52 32.87 211.53 32.87Q215.71 32.87 219.12 34.33Q222.52 35.79 224.73 38.71L219.23 44.24Q217.69 42.39 215.75 41.54Q213.81 40.69 211.62 40.69Q209.55 40.69 208.48 41.31Q207.4 41.93 207.4 43.07Q207.4 44.31 208.62 45.01Q209.85 45.71 211.79 46.24Q213.74 46.76 215.88 47.44Q218.02 48.11 219.97 49.29Q221.91 50.47 223.13 52.43Q224.36 54.39 224.36 57.52Q224.36 62.48 220.77 65.38Q217.18 68.29 211.06 68.29Z M229.42 67.5V33.69H238.62V67.5ZM251.47 67.5V47.55Q251.47 44.59 249.63 42.95Q247.79 41.3 245.08 41.3Q243.22 41.3 241.77 42.05Q240.32 42.79 239.47 44.18Q238.62 45.57 238.62 47.55L235.03 45.8Q235.03 41.86 236.76 39.01Q238.48 36.16 241.42 34.57Q244.36 32.99 248.04 32.99Q251.59 32.99 254.45 34.56Q257.31 36.14 258.99 38.98Q260.67 41.83 260.67 45.78V67.5ZM273.52 67.5V47.55Q273.52 44.59 271.68 42.95Q269.84 41.3 267.13 41.3Q265.33 41.3 263.85 42.05Q262.37 42.79 261.52 44.18Q260.67 45.57 260.67 47.55L255.4 46.31Q255.67 42.21 257.56 39.25Q259.46 36.28 262.55 34.63Q265.64 32.99 269.42 32.99Q273.18 32.99 276.18 34.58Q279.19 36.17 280.95 39.1Q282.72 42.02 282.72 46.11V67.5Z M303.2 68.2Q298.58 68.2 294.89 65.89Q291.21 63.58 289.08 59.61Q286.96 55.63 286.96 50.65Q286.96 45.61 289.08 41.63Q291.21 37.64 294.89 35.32Q298.58 32.99 303.2 32.99Q306.84 32.99 309.71 34.48Q312.58 35.96 314.32 38.57Q316.06 41.18 316.18 44.5V56.69Q316.06 60.01 314.34 62.62Q312.63 65.22 309.73 66.71Q306.84 68.2 303.2 68.2ZM304.91 59.73Q308.76 59.73 311.12 57.17Q313.49 54.6 313.49 50.59Q313.49 47.9 312.42 45.84Q311.35 43.79 309.43 42.62Q307.5 41.46 304.93 41.46Q302.41 41.46 300.48 42.62Q298.56 43.79 297.45 45.85Q296.34 47.92 296.34 50.59Q296.34 53.27 297.44 55.34Q298.54 57.4 300.47 58.57Q302.41 59.73 304.91 59.73ZM313.01 67.5V58.42L314.48 50.17L313.01 42V33.69H322.13V67.5Z M351.91 67.5V48.13Q351.91 45.1 350.02 43.2Q348.13 41.3 345.19 41.3Q343.19 41.3 341.64 42.16Q340.1 43.02 339.24 44.57Q338.37 46.11 338.37 48.13L334.78 46.27Q334.78 42.33 336.51 39.35Q338.23 36.37 341.27 34.68Q344.31 32.99 348.16 32.99Q351.9 32.99 354.83 34.84Q357.76 36.7 359.44 39.69Q361.12 42.69 361.12 46.08V67.5ZM329.16 67.5V33.69H338.37V67.5Z M381.74 68.2Q377.05 68.2 373.34 65.89Q369.63 63.58 367.49 59.61Q365.36 55.63 365.36 50.64Q365.36 45.58 367.49 41.61Q369.63 37.64 373.32 35.32Q377.02 32.99 381.74 32.99Q385.39 32.99 388.31 34.48Q391.22 35.96 393.01 38.57Q394.81 41.18 394.93 44.5V56.51Q394.81 59.84 393.04 62.49Q391.27 65.14 388.33 66.67Q385.39 68.2 381.74 68.2ZM383.31 59.73Q385.9 59.73 387.81 58.57Q389.72 57.4 390.8 55.35Q391.89 53.29 391.89 50.59Q391.89 47.88 390.81 45.84Q389.73 43.8 387.81 42.63Q385.9 41.46 383.35 41.46Q380.81 41.46 378.89 42.63Q376.97 43.81 375.85 45.86Q374.74 47.92 374.74 50.59Q374.74 53.27 375.83 55.34Q376.93 57.4 378.88 58.56Q380.83 59.73 383.31 59.73ZM400.53 67.5H391.41V58.42L392.88 50.17L391.33 42V16.89H400.53Z M421.71 68.2Q417.09 68.2 413.4 65.89Q409.72 63.58 407.59 59.61Q405.47 55.63 405.47 50.65Q405.47 45.61 407.59 41.63Q409.72 37.64 413.4 35.32Q417.09 32.99 421.71 32.99Q425.35 32.99 428.22 34.48Q431.09 35.96 432.83 38.57Q434.57 41.18 434.69 44.5V56.69Q434.57 60.01 432.85 62.62Q431.14 65.22 428.24 66.71Q425.35 68.2 421.71 68.2ZM423.42 59.73Q427.27 59.73 429.63 57.17Q432 54.6 432 50.59Q432 47.9 430.93 45.84Q429.86 43.79 427.94 42.62Q426.01 41.46 423.44 41.46Q420.92 41.46 418.99 42.62Q417.07 43.79 415.96 45.85Q414.85 47.92 414.85 50.59Q414.85 53.27 415.95 55.34Q417.05 57.4 418.98 58.57Q420.92 59.73 423.42 59.73ZM431.52 67.5V58.42L432.99 50.17L431.52 42V33.69H440.64V67.5ZM419.76 29.37 416.26 25.04 426.31 14.12 432.22 21.25Z" fill="#111111"/></svg>
+<nav aria-label="Pie">
+<a href="#como-funciona">Cómo funciona</a>
+<a href="#precios">Precios</a>
+<a href="#preguntas">Preguntas</a>
+<a href="https://vosmanda.vercel.app/la-esquina">Tienda de ejemplo</a>
 </nav>
 <span>© 2026 vosmandá · San Juan, Argentina</span>
+<p class="credit">Fotos de comida: Unsplash. Las tiendas, nombres y pedidos que se ven son de ejemplo.</p>
 </div>
 </footer>
 
+<div class="mbar">
+<div><b>7 días gratis</b><small>Después $50.000 por mes</small></div>
+<a class="btn btn-p" href="https://vosmanda.vercel.app/alta">Probá gratis</a>
 </div>
-
-<script>
-(function(){
-var root=document.querySelector('.vm-root');
-var fmt=function(n){return '$'+Math.round(n).toLocaleString('es-AR');};
-var v=document.getElementById('ventas'),p=document.getElementById('pasa');
-function calc(){var ventas=+v.value,pasa=+p.value,com=ventas*0.28,ah=com*pasa/100;
-document.getElementById('ventasTxt').textContent=fmt(ventas);
-document.getElementById('pasaTxt').textContent=pasa+'%';
-document.getElementById('comisionTxt').textContent=fmt(com);
-document.getElementById('ahorroTxt').textContent=fmt(ah);
-document.getElementById('anualTxt').textContent=fmt(ah*12);}
-v.addEventListener('input',calc);p.addEventListener('input',calc);calc();
-var tabs=[].slice.call(document.querySelectorAll('[data-tab]')),panels=[].slice.call(document.querySelectorAll('[data-panel]'));
-var cur=0,timer=null,auto=true,still=false;
-function show(i){cur=i;tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on?'true':'false');t.style.color=on?'#111111':'#5F5F68';
-var track=t.lastElementChild;track.innerHTML='';if(on){var f=document.createElement('span');f.className=(auto&&!still)?'vm-fill':'vm-fill vm-fill-done';f.style.cssText='display:block;height:100%;background:#111111';track.appendChild(f);}});
-panels.forEach(function(p,k){p.hidden=k!==i;});}
-function stop(){clearInterval(timer);timer=null;}
-function start(){stop();if(auto&&!still)timer=setInterval(function(){show((cur+1)%tabs.length);},7000);}
-tabs.forEach(function(t,k){t.addEventListener('click',function(){auto=false;stop();show(k);});});
-var btns=[].slice.call(document.querySelectorAll('[data-still-toggle]'));
-function setStill(on){still=on;root.classList.toggle('vm-still',on);
-btns.forEach(function(b){b.setAttribute('aria-pressed',on?'true':'false');var l=b.querySelector('[data-still-label]');if(l)l.textContent=on?'Reanudar animaciones':'Pausar animaciones';});
-try{localStorage.setItem('vm-still',on?'1':'0');}catch(e){}
-if(on)stop();else start();show(cur);}
-btns.forEach(function(b){b.addEventListener('click',function(){setStill(!still);});});
-var saved=null;try{saved=localStorage.getItem('vm-still');}catch(e){}
-if(saved==='1')setStill(true);else{show(0);start();}
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('vm-off',!e.isIntersecting);});},{rootMargin:'100px'});
-[].forEach.call(document.querySelectorAll('[data-vm-anim]'),function(el){io.observe(el);});}
-document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();location.hash='demo';});});
-})();
-</script>
 </body>
 </html>
