@@ -32,7 +32,8 @@ img{display:block;max-width:100%}
 .btn:active{transform:scale(.97)}
 .btn-p{background:var(--fb);color:#fff}
 .btn-d{background:var(--ink);color:#fff}
-.btn-o{border:1.5px solid #D9D2D6;color:var(--ink);background:#fff}
+.btn-o{border:1.5px solid #D9D2D6;color:var(--ink);background:#fff;font-family:inherit;cursor:pointer}
+.btn[hidden]{display:none}
 @media (hover:hover){.btn-p:hover{background:#C2185E}.btn-d:hover{background:#2A2A2A}.btn-o:hover{border-color:var(--ink)}}
 /* Encabezado */
 .top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -156,6 +157,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justif
 footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .credit{width:100%;font-size:12px;color:#8A848D}
+/* Demo en el celular */
+.demo{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;overflow:visible}
+.demo::backdrop{background:rgba(17,17,17,.72);backdrop-filter:blur(4px)}
+.demo-in{display:flex;flex-direction:column;align-items:center;gap:14px}
+.demo-ph{width:min(380px,92vw);height:min(780px,calc(100dvh - 120px));border-radius:48px;background:#141214;padding:12px;box-shadow:0 40px 90px -20px rgba(0,0,0,.6)}
+.demo-ph iframe{width:100%;height:100%;border:0;border-radius:37px;background:#fff;display:block}
+.demo-acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.demo-acts .btn{background:#fff;color:var(--ink);border:0;font-family:inherit;cursor:pointer}
+.demo-acts a.btn{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+@media (max-width:480px){.demo-ph{width:100vw;height:calc(100dvh - 76px);border-radius:0;padding:0}.demo-ph iframe{border-radius:0}}
 /* Barra fija en el celular */
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.06)}
 .mbar b{display:block;font-size:15px}.mbar small{color:var(--mut);font-size:13px}
@@ -188,7 +199,7 @@ footer nav a{text-decoration:none;display:inline-flex;align-items:center;min-hei
 <p class="lead">Tus clientes piden desde tu link, pagan con Mercado Pago o transferencia y siguen el pedido en el celular. Vos lo ves entrar en tu panel. Y si querés, te la armamos nosotros.</p>
 <div class="ctas">
 <a class="btn btn-p" href="https://vosmanda.vercel.app/alta">Probá 7 días gratis →</a>
-<a class="btn btn-o" href="https://vosmanda.vercel.app/la-esquina">Ver una tienda de ejemplo</a>
+<button type="button" class="btn btn-o js-demo" hidden>Ver una tienda demo →</button>
 </div>
 <ul class="checks">
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>7 días gratis</li>
@@ -365,7 +376,6 @@ footer nav a{text-decoration:none;display:inline-flex;align-items:center;min-hei
 <a href="#como-funciona">Cómo funciona</a>
 <a href="#precios">Precios</a>
 <a href="#preguntas">Preguntas</a>
-<a href="https://vosmanda.vercel.app/la-esquina">Tienda de ejemplo</a>
 </nav>
 <span>© 2026 vosmandá · San Juan, Argentina</span>
 <p class="credit">Fotos de comida: Unsplash. Las tiendas, nombres y pedidos que se ven son de ejemplo.</p>
@@ -376,5 +386,32 @@ footer nav a{text-decoration:none;display:inline-flex;align-items:center;min-hei
 <div><b>7 días gratis</b><small>Después $50.000 por mes</small></div>
 <a class="btn btn-p" href="https://vosmanda.vercel.app/alta">Probá gratis</a>
 </div>
+<dialog class="demo" id="demo" aria-label="Tienda demo de vosmandá">
+<div class="demo-in">
+<div class="demo-ph"><iframe id="demo-frame" title="Tienda demo de vosmandá" loading="lazy"></iframe></div>
+<div class="demo-acts">
+<button type="button" class="btn" id="demo-close">Cerrar</button>
+<a class="btn" id="demo-open" target="_blank" rel="noopener">Abrir en otra pestaña</a>
+</div>
+</div>
+</dialog>
+<script>
+{
+/* Dirección de la tienda demo de la app. Vacía = el botón no se muestra. */
+const DEMO_URL = '';
+const d = document.getElementById('demo'), f = document.getElementById('demo-frame');
+document.getElementById('demo-open').href = DEMO_URL;
+if (DEMO_URL && d.showModal) {
+  document.querySelectorAll('.js-demo').forEach(b => {
+    b.hidden = false;
+    b.addEventListener('click', () => { if (!f.src) f.src = DEMO_URL; d.showModal(); document.body.style.overflow = 'hidden'; });
+  });
+}
+const close = () => d.close();
+document.getElementById('demo-close').addEventListener('click', close);
+d.addEventListener('click', e => { if (e.target === d) close(); });
+d.addEventListener('close', () => { document.body.style.overflow = ''; });
+}
+</script>
 </body>
 </html>
